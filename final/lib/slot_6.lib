@@ -1,4 +1,4 @@
-library (slot_1) {
+library (slot_6) {
   input_threshold_pct_fall: 50.0;
   input_threshold_pct_rise: 50.0;
   output_threshold_pct_fall: 50.0;
@@ -8,6 +8,6 @@ library (slot_1) {
   slew_upper_threshold_pct_fall: 80.0;
   slew_upper_threshold_pct_rise: 80.0;
   
-  cell (slot_1) {
+  cell (slot_6) {
   }
 }

@@ -1,4 +1,4 @@
-module slot_1 (
+module slot_6 (
     inout analog_bus0,
     inout analog_bus1,
     inout analog_bus2,
@@ -10,7 +10,7 @@ module slot_1 (
     inout ibias0,
     inout ibias1,
     inout reset,
-    inout [1:0] s1_an,
+    inout [1:0] s6_an,
     inout vbias,
     inout vdd_3v3,
     inout vdd_5v0,
