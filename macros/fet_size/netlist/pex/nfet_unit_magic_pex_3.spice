@@ -1,0 +1,13 @@
+* PEX produced on Fri Dec  4 02:56:02 PM CET 2026 using /foss/tools/sak/sak-pex.sh with m=3 and s=1 (extresist threshold=10000 mOhm, minres=1000 mOhm, mindelay=1 ps)
+* NGSPICE file created from nfet_unit_pex.ext - technology: gf180mcuD
+
+.subckt nfet_unit_pex D G S B
+X0 S G D B nfet_03v3 ad=1p pd=4u as=1p ps=4u w=1u l=2.5u
+C0 G D 0.03464f
+C1 G S 0.03464f
+C2 D S 0.01351f
+C3 S B 0.17999f
+C4 D B 0.11688f
+C5 G B 1.09303f
+.ends
+

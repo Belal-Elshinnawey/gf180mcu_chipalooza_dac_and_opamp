@@ -1,0 +1,43 @@
+** sch_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/testbenches/xschem/fet_size_tb_pfet_unit_pex.sch
+**.subckt fet_size_tb_pfet_unit_pex
+x1 D G S S pfet_unit_pex
+**** begin user architecture code
+
+.include /foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+
+
+
+.include ../../../netlist/pex/pfet_unit_magic_pex_3.spice
+vs S 0 dc 3.3
+vg G 0 dc 2.3 ac 0
+vd D 0 dc 1.65 ac 0
+vb B 0 dc 3.3
+.control
+save all
+
+* --- DC operating point: Id ---
+op
+let id_v = abs(i(vd))
+echo id=$&id_v
+
+* --- AC at gate: gm (real part of id response) and Cgg (imag part of ig response) ---
+alter @vg[acmag] = 1
+ac lin 1 1meg 1meg
+let gm_v  = abs(real(i(vd)))
+let cgg_v = abs(imag(i(vg))) / (2*3.14159265358979*1meg)
+echo gm=$&gm_v cgg=$&cgg_v
+
+* --- AC at drain: gds (real part of id response) ---
+alter @vg[acmag] = 0
+alter @vd[acmag] = 1
+ac lin 1 1meg 1meg
+let gds_v = abs(real(i(vd)))
+let ro_v  = 1/gds_v
+echo gds=$&gds_v ro=$&ro_v
+.endc
+
+
+**** end user architecture code
+**.ends
+.end

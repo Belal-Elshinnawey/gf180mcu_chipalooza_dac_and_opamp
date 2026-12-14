@@ -1,0 +1,494 @@
+* PEX produced on Sat Dec 12 02:21:39 PM CET 2026 using /foss/tools/sak/sak-pex.sh with m=2 and s=1
+* NGSPICE file created from output_buffer_pex.ext - technology: gf180mcuD
+
+.subckt output_buffer_pex vin vout VDD VSS high_side_vov high_side_Vbias
++ low_side_Vbias low_side_vov pbat vswitch_d
+X0 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X1 VSS buffer_body_0.nbat vout VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X2 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X3 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X4 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X5 vout buffer_body_0.body_low buffer_body_0.nbat vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X6 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X7 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X8 vout buffer_body_0.body_low buffer_body_0.body_low vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X9 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X10 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X11 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X12 VSS buffer_body_0.nbat vout VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X13 pbat vswitch_d vout vin nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X14 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X15 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X16 VDD high_side_vov pbat VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X17 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X18 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X19 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X20 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X21 vout buffer_body_0.nbat VSS VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X22 buffer_body_0.nbat buffer_body_0.body_low vout vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X23 buffer_body_0.body_low buffer_body_0.body_low vout vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X24 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X25 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X26 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X27 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X28 pbat vswitch_d vout vin nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X29 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X30 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X31 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X32 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X33 vswitch_d vswitch_d vout vout nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X34 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X35 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X36 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X37 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X38 vout buffer_body_0.nbat VSS VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X39 vout vswitch_d pbat vin nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X40 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X41 vout buffer_body_0.nbat VSS VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X42 VDD pbat vout VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X43 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X44 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X45 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X46 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X47 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X48 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X49 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X50 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X51 buffer_body_0.nbat buffer_body_0.body_low vout vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X52 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X53 vout buffer_body_0.nbat VSS VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X54 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X55 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X56 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X57 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X58 buffer_body_0.body_low buffer_body_0.body_low vout vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X59 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X60 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X61 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X62 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X63 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X64 vout vswitch_d pbat vin nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X65 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X66 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X67 vswitch_d vswitch_d vout vout nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X68 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X69 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X70 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X71 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X72 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X73 buffer_body_0.body_low buffer_body_0.body_low vout vout pfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.28u
+X74 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X75 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X76 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X77 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X78 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X79 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X80 vout vswitch_d vswitch_d vout nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X81 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X82 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X83 a_21023_n5742# a_21023_n5742# low_side_Vbias low_side_Vbias nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X84 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X85 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X86 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X87 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X88 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X89 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X90 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X91 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X92 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X93 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X94 a_21164_90# buffer_body_0.nbat cap_mim_2f0_m4m5_noshield c_width=32u c_length=32u
+X95 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X96 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X97 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X98 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X99 VDD pbat vout VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X100 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X101 vout pbat VDD VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X102 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X103 low_side_Vbias a_21023_n5742# a_21023_n5742# low_side_Vbias nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X104 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X105 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X106 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X107 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X108 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X109 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X110 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X111 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X112 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X113 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X114 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X115 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X116 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X117 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X118 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X119 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X120 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X121 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X122 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X123 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X124 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X125 vout pbat VDD VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X126 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X127 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X128 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X129 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X130 a_21164_90# a_21164_90# high_side_Vbias high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X131 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X132 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X133 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X134 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X135 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X136 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X137 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X138 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X139 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X140 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X141 VDD pbat vout VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X142 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X143 vout buffer_body_0.body_low buffer_body_0.nbat vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X144 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X145 VSS buffer_body_0.nbat vout VSS nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X146 VDD high_side_vov pbat VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X147 low_side_Vbias a_21023_n5742# a_21023_n5742# low_side_Vbias nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X148 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X149 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X150 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X151 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X152 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X153 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X154 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X155 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X156 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X157 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X158 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X159 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X160 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X161 buffer_body_0.nbat buffer_body_0.body_low vout vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X162 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X163 high_side_Vbias a_21164_90# a_21164_90# high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X164 a_21023_n5742# a_21023_n5742# low_side_Vbias low_side_Vbias nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X165 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X166 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X167 VSS buffer_body_0.nbat vout VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X168 vout buffer_body_0.body_low buffer_body_0.body_low vout pfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.28u
+X169 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X170 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X171 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X172 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X173 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X174 vout vswitch_d vswitch_d vout nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X175 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X176 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X177 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X178 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X179 VSS buffer_body_0.nbat vout VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X180 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X181 vout a_21164_90# VDD VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X182 VSS buffer_body_0.nbat vout VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X183 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X184 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X185 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X186 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X187 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X188 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X189 VDD pbat vout VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X190 high_side_Vbias a_21164_90# a_21164_90# high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X191 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X192 pbat vswitch_d vout vin nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X193 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X194 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X195 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X196 low_side_Vbias a_21023_n5742# a_21023_n5742# low_side_Vbias nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X197 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X198 vswitch_d vswitch_d vout vout nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X199 vout buffer_body_0.body_low buffer_body_0.nbat vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X200 vout buffer_body_0.body_low buffer_body_0.body_low vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X201 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X202 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X203 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X204 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X205 vout pbat VDD VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X206 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X207 a_21164_90# a_21164_90# high_side_Vbias high_side_Vbias pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X208 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X209 pbat vswitch_d vout vin nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X210 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X211 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X212 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X213 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X214 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X215 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X216 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X217 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X218 vswitch_d vswitch_d vout vout nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X219 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X220 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X221 a_21164_90# a_21164_90# high_side_Vbias high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X222 vout a_21164_90# VDD VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X223 vout buffer_body_0.body_low buffer_body_0.nbat vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X224 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X225 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X226 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X227 buffer_body_0.body_low buffer_body_0.body_low vout vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X228 vout a_21164_90# VDD VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X229 vswitch_d vswitch_d vout vout nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X230 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X231 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X232 low_side_Vbias a_21023_n5742# a_21023_n5742# low_side_Vbias nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X233 VDD pbat vout VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X234 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X235 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X236 buffer_body_0.nbat buffer_body_0.body_low vout vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X237 buffer_body_0.body_low buffer_body_0.body_low vout vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X238 vout vswitch_d vswitch_d vout nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X239 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X240 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X241 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X242 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X243 vout pbat VDD VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X244 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X245 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X246 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X247 a_21023_n5742# a_21023_n5742# low_side_Vbias low_side_Vbias nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X248 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X249 vout a_21164_90# VDD VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X250 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X251 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X252 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X253 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X254 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X255 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X256 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X257 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X258 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X259 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X260 buffer_body_0.body_low buffer_body_0.body_low vout vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X261 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X262 VSS buffer_body_0.nbat vout VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X263 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X264 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X265 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X266 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X267 vout pbat VDD VDD pfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.28u
+X268 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X269 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X270 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X271 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X272 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X273 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X274 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X275 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X276 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X277 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X278 vout buffer_body_0.nbat VSS VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X279 vout buffer_body_0.body_low buffer_body_0.body_low vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X280 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X281 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X282 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X283 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X284 buffer_body_0.body_low buffer_body_0.body_low vout vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X285 buffer_body_0.nbat buffer_body_0.body_low vout vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X286 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X287 vout buffer_body_0.nbat VSS VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X288 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X289 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X290 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X291 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X292 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X293 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X294 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X295 vout a_21164_90# VDD VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X296 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X297 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X298 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X299 VDD pbat vout VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X300 vout pbat VDD VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X301 VDD high_side_vov pbat VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X302 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X303 low_side_Vbias a_21023_n5742# a_21023_n5742# low_side_Vbias nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X304 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X305 vout buffer_body_0.nbat VSS VSS nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X306 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X307 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X308 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X309 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X310 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X311 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X312 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X313 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X314 vout buffer_body_0.nbat VSS VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X315 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X316 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X317 vout a_21164_90# VDD VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X318 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X319 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X320 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X321 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X322 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X323 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X324 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X325 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X326 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X327 VDD pbat vout VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X328 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X329 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X330 vout vswitch_d pbat vin nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X331 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X332 vout buffer_body_0.body_low buffer_body_0.body_low vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X333 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X334 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X335 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X336 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X337 vout vswitch_d vswitch_d vout nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X338 a_21164_90# a_21164_90# high_side_Vbias high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X339 vout pbat VDD VDD pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X340 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X341 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X342 vout a_21164_90# VDD VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X343 vout a_21164_90# VDD VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X344 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X345 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X346 VSS buffer_body_0.nbat vout VSS nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X347 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X348 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X349 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X350 a_21023_n5742# a_21023_n5742# low_side_Vbias low_side_Vbias nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X351 vout vswitch_d pbat vin nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X352 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X353 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X354 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X355 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X356 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X357 VSS low_side_vov buffer_body_0.body_low VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X358 high_side_Vbias a_21164_90# a_21164_90# high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X359 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X360 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X361 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X362 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X363 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X364 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X365 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X366 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X367 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X368 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X369 a_21023_n5742# pbat cap_mim_2f0_m4m5_noshield c_width=32u c_length=32u
+X370 buffer_body_0.nbat buffer_body_0.body_low vout vin pfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.28u
+X371 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X372 pbat vswitch_d vout vin nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X373 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X374 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X375 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X376 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X377 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X378 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X379 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X380 vout a_21164_90# VDD VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X381 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X382 buffer_body_0.nbat low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X383 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X384 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X385 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X386 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X387 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X388 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X389 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X390 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X391 high_side_Vbias a_21164_90# a_21164_90# high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X392 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X393 VDD high_side_vov pbat VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X394 vout pbat VDD VDD pfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.28u
+X395 vout buffer_body_0.body_low buffer_body_0.nbat vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X396 vout buffer_body_0.body_low buffer_body_0.body_low vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X397 buffer_body_0.nbat buffer_body_0.body_low vout vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X398 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X399 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X400 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X401 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X402 vout a_21164_90# VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X403 vout a_21023_n5742# VSS VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X404 VDD a_21164_90# vout VDD pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X405 high_side_Vbias a_21164_90# a_21164_90# high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X406 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X407 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X408 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X409 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X410 vswitch_d high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X411 VDD high_side_vov vswitch_d VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X412 VSS low_side_vov buffer_body_0.nbat VSS nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X413 vout buffer_body_0.body_low buffer_body_0.nbat vin pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X414 vout buffer_body_0.body_low buffer_body_0.nbat vin pfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.28u
+X415 vout buffer_body_0.body_low buffer_body_0.body_low vout pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X416 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X417 pbat high_side_vov VDD VDD pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X418 a_21164_90# a_21164_90# high_side_Vbias high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X419 a_21023_n5742# a_21023_n5742# low_side_Vbias low_side_Vbias nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X420 buffer_body_0.body_low low_side_vov VSS VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X421 vout a_21164_90# VDD VDD pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X422 VSS a_21023_n5742# vout VSS nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+C0 w_156_n1167# buffer_body_0.body_low 0.06801f
+C1 w_156_n1167# vswitch_d 0.02633f
+C2 w_4720_n1167# buffer_body_0.body_low 0.07738f
+C3 w_4720_n1167# high_side_vov 0.01594f
+C4 w_4720_n1167# vswitch_d 0.02583f
+C5 w_4720_n1167# low_side_vov 0.01085f
+C6 w_23022_2316# a_21164_90# 0.0693f
+C7 a_21164_90# buffer_body_0.nbat 3.81184f
+C8 a_21164_90# a_21023_n5742# 1.36586f
+C9 a_21164_90# high_side_Vbias 13.5403f
+C10 a_21164_90# vout 15.4309f
+C11 a_21164_90# VDD 21.207f
+C12 a_21164_90# pbat 0.19265f
+C13 buffer_body_0.body_low buffer_body_0.nbat 15.113f
+C14 buffer_body_0.body_low vout 10.0063f
+C15 buffer_body_0.body_low vin 4.03368f
+C16 buffer_body_0.body_low pbat 0.01153f
+C17 buffer_body_0.body_low vswitch_d 0.17081f
+C18 buffer_body_0.body_low low_side_vov 27.829f
+C19 buffer_body_0.nbat a_21023_n5742# 0.19715f
+C20 buffer_body_0.nbat vout 6.36036f
+C21 buffer_body_0.nbat vin 0.73065f
+C22 buffer_body_0.nbat VDD 0.72249f
+C23 buffer_body_0.nbat pbat 4.64051f
+C24 buffer_body_0.nbat vswitch_d 0.02608f
+C25 buffer_body_0.nbat low_side_vov 33.4258f
+C26 a_21023_n5742# m4_21137_n702# 0.03695f
+C27 a_21023_n5742# vout 20.0151f
+C28 a_21023_n5742# VDD 0.01282f
+C29 a_21023_n5742# low_side_Vbias 14.673f
+C30 a_21023_n5742# pbat 3.97069f
+C31 m4_21137_n702# vout 0.22042f
+C32 m4_21137_n702# VDD 0.06753f
+C33 high_side_Vbias vout 0.47867f
+C34 vout vin 0.66716f
+C35 vout VDD 45.388f
+C36 vout low_side_Vbias 0.32166f
+C37 vout pbat 3.94601f
+C38 vout vswitch_d 7.97783f
+C39 vin VDD 0.0272f
+C40 vin high_side_vov 0.01763f
+C41 vin pbat 0.50042f
+C42 vin vswitch_d 3.09691f
+C43 vin low_side_vov 0.03916f
+C44 VDD high_side_vov 42.2342f
+C45 VDD pbat 17.6772f
+C46 VDD vswitch_d 2.64975f
+C47 high_side_vov pbat 13.9214f
+C48 high_side_vov vswitch_d 15.9245f
+C49 pbat vswitch_d 8.1839f
+C50 low_side_vov VSS 67.27129f
+C51 vswitch_d VSS 5.33129f
+C52 pbat VSS 7.15083f
+C53 high_side_vov VSS 1.56625f
+C54 low_side_Vbias VSS 4.5433f
+C55 VDD VSS 98.63271f
+C56 vin VSS 10.8542f
+C57 vout VSS 55.5217f
+C58 high_side_Vbias VSS 8.74646f
+C59 m4_21137_n702# VSS 0.18988f ; **FLOATING
+C60 a_21023_n5742# VSS 41.587f
+C61 buffer_body_0.nbat VSS 24.6477f
+C62 buffer_body_0.body_low VSS 12.9154f
+C63 a_21164_90# VSS 15.0606f
+.ends
+

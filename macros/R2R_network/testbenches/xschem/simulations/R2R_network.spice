@@ -1,0 +1,56 @@
+** sch_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/R2R_network/schematic/xschem/R2R_network.sch
+**.subckt R2R_network vref0 vref1 vref2 vref3 vref4 vref5 vref6 vref7 vref8 vref9 vref10 vref11 vref12 vref13 vref14 vref15 vout
+*+ VSS VREF
+*.iopin vref0
+*.iopin vref1
+*.iopin vref2
+*.iopin vref3
+*.iopin vref4
+*.iopin vref5
+*.iopin vref6
+*.iopin vref7
+*.iopin vref8
+*.iopin vref9
+*.iopin vref10
+*.iopin vref11
+*.iopin vref12
+*.iopin vref13
+*.iopin vref14
+*.iopin vref15
+*.iopin vout
+*.iopin VSS
+*.iopin VREF
+XR1 vref0 net1 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR2 net1 VREF VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR3 vref1 net2 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR4 net2 net1 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR5 vref2 net3 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR6 net3 net2 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR7 vref3 net4 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR8 net4 net3 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR9 vref4 net5 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR10 net5 net4 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR11 vref5 net6 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR12 net6 net5 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR13 vref6 net7 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR14 net7 net6 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR15 vref7 vmid VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR16 vmid net7 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR17 vref8 net8 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR18 net8 vmid VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR19 vref9 net9 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR20 net9 net8 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR21 vref10 net10 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR22 net10 net9 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR23 vref11 net11 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR24 net11 net10 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR25 vref12 net12 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR26 net12 net11 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR27 vref13 net13 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR28 net13 net12 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR29 vref14 net14 VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR30 net14 net13 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+XR31 vref15 vout VSS ppolyf_u_1k r_width=2e-6 r_length=39.4e-6
+XR32 vout net14 VSS ppolyf_u_1k r_width=2e-6 r_length=19.70e-6
+**.ends
+.end

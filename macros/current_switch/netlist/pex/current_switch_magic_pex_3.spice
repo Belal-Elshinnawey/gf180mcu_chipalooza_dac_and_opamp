@@ -1,0 +1,413 @@
+* PEX produced on Sun Dec 13 06:14:48 AM CET 2026 using /foss/tools/sak/sak-pex.sh with m=3 and s=1 (extresist threshold=10000 mOhm, minres=1000 mOhm, mindelay=1 ps)
+* NGSPICE file created from current_switch_pex.ext - technology: gf180mcuD
+
+.subckt current_switch_pex ibias vswitch_d vswitch low_side_vov low_side_Vbias
++ high_side_Vbias pbat VSS VDD high_side_vov
+X0 VSS.t38 low_side_vov low_side_Vbias VSS.t37 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X1 VSS.t1 ibias high_side_vov VSS.t5 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=1.5u
+X2 low_side_vov low_side_vov VSS VSS.t48 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X3 VSS.t35 low_side_vov pbat VSS.t82 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X4 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X5 high_side_vov high_side_vov VDD.t51 VDD.t52 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X6 VDD.t64 high_side_vov high_side_vov VDD.t58 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X7 VDD.t51 high_side_vov high_side_vov VDD.t45 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X8 high_side_vov high_side_vov VDD.t49 VDD.t52 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X9 VDD.t62 high_side_vov high_side_vov VDD.t58 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X10 VDD.t49 high_side_vov high_side_vov VDD.t45 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X11 high_side_Vbias high_side_Vbias VDD VDD.t25 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X12 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X13 low_side_Vbias low_side_vov VSS VSS.t30 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X14 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X15 low_side_vov low_side_vov VSS.t35 VSS.t60 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X16 low_side_Vbias high_side_vov VDD VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X17 high_side_Vbias high_side_Vbias VDD VDD.t25 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X18 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X19 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X20 VSS low_side_vov low_side_vov VSS.t54 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X21 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X22 VSS.t35 low_side_vov pbat VSS.t82 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+D0 VSS.t92 vswitch diode_nd2ps_03v3 pj=8u area=4p
+X23 VSS.t1 ibias ibias VSS.t14 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=1.5u
+X24 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X25 pbat low_side_vov VSS VSS.t76 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X26 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X27 VDD VDD.t21 VDD VDD.t14 pfet_03v3 ad=0.39p pd=2.02u as=38.52p ps=0.21336m w=1.5u l=1.5u
+X28 VSS.t8 ibias high_side_vov VSS.t5 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=1.5u
+X29 pbat low_side_vov VSS VSS.t76 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X30 VSS.t35 low_side_vov pbat VSS.t82 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X31 VDD VDD.t17 VDD VDD.t14 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X32 VSS low_side_Vbias low_side_Vbias VSS.t24 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X33 VDD.t62 high_side_vov high_side_vov VDD.t58 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X34 VDD.t49 high_side_vov high_side_vov VDD.t45 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X35 high_side_vov high_side_vov VDD.t49 VDD.t52 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X36 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X37 low_side_Vbias low_side_vov VSS.t35 VSS.t34 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X38 low_side_Vbias low_side_Vbias VSS.t1 VSS.t18 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X39 VSS.t35 low_side_vov low_side_vov VSS.t66 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X40 high_side_vov high_side_vov VDD.t47 VDD.t52 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X41 VDD.t59 high_side_vov high_side_vov VDD.t58 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X42 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X43 VDD.t47 high_side_vov high_side_vov VDD.t45 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X44 high_side_vov high_side_vov VDD.t46 VDD.t52 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X45 VDD.t59 high_side_vov high_side_vov VDD.t58 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X46 low_side_vov low_side_vov VSS.t35 VSS.t60 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X47 high_side_vov ibias VSS.t1 VSS.t0 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=1.5u
+X48 VDD.t46 high_side_vov high_side_vov VDD.t45 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X49 high_side_Vbias high_side_Vbias VDD VDD.t25 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X50 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X51 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X52 high_side_Vbias high_side_Vbias VDD VDD.t25 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X53 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X54 VSS low_side_Vbias low_side_Vbias VSS.t24 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X55 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X56 high_side_Vbias high_side_Vbias VDD.t26 VDD.t25 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X57 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X58 VSS.t7 ibias high_side_vov VSS.t5 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=1.5u
+X59 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X60 VSS.t35 low_side_vov pbat VSS.t82 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X61 low_side_Vbias low_side_vov VSS VSS.t30 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X62 VDD VDD.t23 VDD VDD.t14 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X63 VSS low_side_vov low_side_vov VSS.t54 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X64 VSS.t35 low_side_vov low_side_vov VSS.t66 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X65 pbat low_side_vov VSS VSS.t76 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X66 VDD VDD.t19 VDD VDD.t14 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X67 VDD VDD.t15 VDD VDD.t14 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X68 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X69 high_side_vov ibias VSS.t1 VSS.t0 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=1.5u
+X70 low_side_vov low_side_vov VSS.t35 VSS.t60 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X71 VSS low_side_vov low_side_Vbias VSS.t32 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X72 VDD.t36 high_side_Vbias high_side_Vbias VDD.t32 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X73 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X74 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X75 high_side_vov high_side_vov VDD.t47 VDD.t52 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X76 VDD.t59 high_side_vov high_side_vov VDD.t58 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X77 VDD.t33 high_side_Vbias high_side_Vbias VDD.t32 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X78 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X79 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X80 VDD.t47 high_side_vov high_side_vov VDD.t45 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X81 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X82 high_side_Vbias high_side_Vbias VDD.t26 VDD.t25 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X83 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X84 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X85 high_side_Vbias low_side_vov VSS VSS.t30 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X86 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X87 high_side_vov high_side_vov VDD.t64 VDD.t65 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X88 VSS low_side_Vbias low_side_Vbias VSS.t24 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X89 VSS.t35 low_side_vov low_side_vov VSS.t66 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X90 low_side_Vbias low_side_Vbias VSS.t1 VSS.t18 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X91 VSS.t35 low_side_vov low_side_vov VSS.t66 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X92 high_side_vov high_side_vov VDD.t62 VDD.t65 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X93 ibias ibias VSS.t1 VSS.t10 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=1.5u
+X94 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X95 VSS.t6 ibias high_side_vov VSS.t5 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=1.5u
+X96 VSS.t35 low_side_vov pbat VSS.t82 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X97 high_side_vov ibias VSS.t1 VSS.t0 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=1.5u
+X98 VDD VDD.t9 VDD VDD.t1 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X99 VDD VDD.t13 VDD VDD.t14 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X100 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X101 low_side_vov low_side_vov VSS VSS.t48 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X102 VSS low_side_vov high_side_Vbias VSS.t32 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X103 VDD high_side_vov low_side_Vbias VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X104 VSS low_side_vov low_side_vov VSS.t54 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X105 low_side_Vbias low_side_vov VSS.t35 VSS.t34 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X106 VDD high_side_vov low_side_Vbias VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X107 VDD VDD.t5 VDD VDD.t1 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X108 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X109 VDD high_side_Vbias high_side_Vbias VDD.t32 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X110 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X111 low_side_vov low_side_vov VSS.t35 VSS.t60 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X112 VDD.t33 high_side_Vbias high_side_Vbias VDD.t32 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X113 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X114 pbat low_side_vov VSS VSS.t30 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X115 VSS.t38 low_side_vov low_side_Vbias VSS.t37 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X116 VDD.t33 high_side_Vbias high_side_Vbias VDD.t32 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X117 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X118 high_side_vov high_side_vov VDD.t62 VDD.t65 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X119 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X120 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X121 low_side_vov low_side_vov VSS VSS.t48 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X122 ibias ibias VSS.t1 VSS.t10 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=1.5u
+X123 high_side_vov high_side_vov VDD.t59 VDD.t65 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X124 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X125 high_side_vov high_side_vov VDD.t59 VDD.t65 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X126 VSS.t35 low_side_vov low_side_vov VSS.t66 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X127 VSS low_side_vov pbat VSS.t32 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X128 low_side_Vbias low_side_Vbias VSS.t1 VSS.t18 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X129 high_side_Vbias low_side_vov VSS.t35 VSS.t34 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X130 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X131 VSS.t35 low_side_vov low_side_vov VSS.t66 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X132 high_side_vov high_side_vov VDD VDD.t38 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X133 VDD VDD.t11 VDD VDD.t1 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X134 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X135 VSS low_side_vov low_side_vov VSS.t54 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X136 VDD high_side_vov low_side_Vbias VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X137 high_side_vov ibias VSS.t1 VSS.t0 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=1.5u
+X138 VSS.t1 ibias ibias VSS.t14 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=1.5u
+X139 high_side_vov high_side_vov VDD.t42 VDD.t38 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X140 VDD high_side_vov low_side_Vbias VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X141 VDD VDD.t7 VDD VDD.t1 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X142 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X143 low_side_vov low_side_vov VSS VSS.t48 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X144 VDD VDD.t3 VDD VDD.t1 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X145 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X146 VSS.t38 low_side_vov high_side_Vbias VSS.t37 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+D1 vswitch VDD.t83 diode_pd2nw_03v3 pj=8u area=4p
+X147 VDD high_side_vov low_side_Vbias VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X148 VDD.t26 high_side_Vbias high_side_Vbias VDD.t32 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X149 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X150 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X151 VSS low_side_vov high_side_Vbias VSS.t32 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X152 low_side_vov low_side_vov VSS VSS.t48 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X153 pbat low_side_vov VSS VSS.t76 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X154 ibias ibias VSS.t1 VSS.t10 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=1.5u
+X155 VSS low_side_Vbias low_side_Vbias VSS.t24 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X156 low_side_vov low_side_vov VSS.t35 VSS.t60 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X157 pbat low_side_vov VSS VSS.t30 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X158 low_side_Vbias low_side_Vbias VSS.t1 VSS.t18 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X159 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X160 low_side_Vbias high_side_vov VDD VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X161 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X162 pbat low_side_vov VSS.t35 VSS.t34 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X163 high_side_vov high_side_vov VDD.t59 VDD.t65 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X164 low_side_Vbias high_side_vov VDD VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X165 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X166 VSS low_side_vov low_side_vov VSS.t54 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X167 high_side_vov high_side_vov VDD.t42 VDD.t38 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X168 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X169 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X170 VSS low_side_vov pbat VSS.t32 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X171 VSS.t1 ibias ibias VSS.t14 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=1.5u
+X172 high_side_vov high_side_vov VDD.t39 VDD.t38 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X173 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X174 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X175 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X176 VSS.t38 low_side_vov high_side_Vbias VSS.t37 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X177 VSS.t38 low_side_vov pbat VSS.t37 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X178 high_side_vov high_side_vov VDD.t39 VDD.t38 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X179 VDD high_side_vov low_side_Vbias VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X180 VDD.t2 VDD.t0 VDD VDD.t1 pfet_03v3 ad=0.39p pd=2.02u as=0 ps=0 w=1.5u l=1.5u
+X181 pbat low_side_vov VSS VSS.t76 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X182 VSS low_side_Vbias low_side_Vbias VSS.t24 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X183 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X184 low_side_vov low_side_vov VSS VSS.t48 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X185 low_side_Vbias low_side_Vbias VSS.t1 VSS.t18 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X186 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X187 high_side_Vbias low_side_vov VSS VSS.t30 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X188 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X189 VSS low_side_vov low_side_Vbias VSS.t32 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X190 VSS low_side_vov low_side_vov VSS.t54 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X191 ibias ibias VSS.t1 VSS.t10 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=1.5u
+X192 low_side_Vbias high_side_vov VDD VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X193 VSS.t35 low_side_vov pbat VSS.t82 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X194 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X195 low_side_vov low_side_vov VSS.t35 VSS.t60 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X196 VSS.t1 ibias ibias VSS.t14 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=1.5u
+X197 low_side_Vbias high_side_vov VDD VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X198 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X199 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X200 pbat low_side_vov VSS.t35 VSS.t34 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X201 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X202 low_side_Vbias high_side_vov VDD VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X203 low_side_vov vswitch vswitch_d vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X204 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X205 pbat low_side_vov VSS VSS.t76 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X206 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X207 VSS low_side_Vbias low_side_Vbias VSS.t24 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X208 high_side_vov high_side_vov VDD.t39 VDD.t38 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X209 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X210 vswitch_d vswitch low_side_vov vswitch_d pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X211 high_side_Vbias low_side_vov VSS.t35 VSS.t34 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X212 VSS.t38 low_side_vov pbat VSS.t37 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X213 low_side_Vbias low_side_Vbias VSS.t1 VSS.t18 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+R0 VSS.t24 VSS.t30 430.658
+R1 VSS.t14 VSS.t10 378.64
+R2 VSS.t0 VSS.t5 379.562
+R3 VSS.t18 VSS.t24 197.081
+R4 VSS.t30 VSS.t32 197.081
+R5 VSS.t32 VSS.t48 197.081
+R6 VSS.t82 VSS.t76 197.081
+R7 VSS.t60 VSS.t82 197.081
+R8 VSS.t66 VSS.t60 197.081
+R9 VSS.t34 VSS.t66 197.081
+R10 VSS.t37 VSS.t34 197.081
+R11 VSS.t6 VSS.t1 2.26796
+R12 VSS.t1 VSS.t7 2.26796
+R13 VSS.t8 VSS.t1 2.26796
+R14 VSS.t35 VSS 1.28095
+R15 VSS VSS.t1 1.81853
+R16 VSS.t38 VSS.t35 1.94763
+R17 VSS.n0 VSS.t92 245.299
+R18 VSS.t10 VSS.t1 332.392
+R19 VSS.t38 VSS.n0 1.87654
+R20 VSS.t38 VSS.t1 9.00936
+R21 VSS.n0 VSS.t1 1.74435
+R22 VSS.n1 VSS.t38 1.83375
+R23 VSS.n1 VSS.t1 2.18882
+R24 VSS.t1 VSS.t18 242.004
+R25 VSS.t0 VSS.t1 133.427
+R26 VSS.t54 VSS.n0 52.2357
+R27 VSS.t48 VSS.n0 145.709
+R28 VSS.t76 VSS.n1 168.07
+R29 VSS.t54 VSS.n1 30.308
+R30 VSS.t1 VSS.t5 332.849
+R31 VSS.t1 VSS.t14 144.631
+R32 VSS.t37 VSS.t92 527.544
+R33 VSS.t37 VSS.t38 446.45
+R34 VSS.t92 VSS.t38 1.473
+R35 VSS.n1 VSS.t92 242.989
+R36 VDD.t45 VDD.t38 116.763
+R37 VDD.t65 VDD.t58 116.763
+R38 VDD.t77 VDD.t71 116.763
+R39 VDD.t14 VDD.t1 116.763
+R40 VDD.n3 VDD.t45 107.225
+R41 VDD.n0 VDD.t71 100.579
+R42 VDD.t58 VDD.n2 100.29
+R43 VDD.n5 VDD.t38 100.001
+R44 VDD.n1 VDD.t65 99.4225
+R45 VDD.t39 VDD.n3 1.71855
+R46 VDD.n4 VDD.t25 10.2007
+R47 VDD VDD.t77 45.6652
+R48 VDD.n1 VDD.n0 43.9311
+R49 VDD.n2 VDD.t52 16.4745
+R50 VDD.t52 VDD.n3 9.53807
+R51 VDD.n3 VDD.n1 2.77614
+R52 VDD.n0 VDD 2.57368
+R53 VDD.t46 VDD.t59 1.55669
+R54 VDD.t26 VDD.t33 1.5438
+R55 VDD.t51 VDD.t49 1.21415
+R56 VDD.t33 VDD.t36 1.13342
+R57 VDD.t49 VDD.t47 1.13342
+R58 VDD.t59 VDD.t62 1.13342
+R59 VDD.t62 VDD.t64 1.13342
+R60 VDD.t36 VDD 0.967191
+R61 VDD.t47 VDD.t46 0.647691
+R62 VDD.n0 VDD 2.42405
+R63 VDD VDD.t51 1.15259
+R64 VDD VDD.t64 1.04225
+R65 VDD VDD.t42 0.402888
+R66 VDD.n5 VDD.t42 1.55043
+R67 VDD.n5 VDD.t39 1.89268
+R68 VDD.t42 VDD.t39 0.587502
+R69 VDD.n1 VDD.t64 6.82756
+R70 VDD.n1 VDD.n2 6.6022
+R71 VDD.t64 VDD.n2 3.68761
+R72 VDD.n5 VDD 2.46076
+R73 VDD.n5 VDD.n2 173.982
+R74 VDD VDD.n2 0.770026
+R75 VDD VDD.n4 44.5987
+R76 VDD VDD.t14 101.52
+R77 VDD.n4 VDD.t14 9614.98
+R78 VDD VDD.t26 0.37852
+R79 VDD.t26 VDD 1.65713
+R80 VDD.t1 VDD 1478.74
+R81 VDD.t1 VDD 57.6874
+R82 VDD.t11 VDD.t9 25.7128
+R83 VDD.t11 VDD 5.02811
+R84 VDD.t9 VDD 5.79746
+R85 VDD.t23 VDD.t21 26.3583
+R86 VDD.t23 VDD 4.98043
+R87 VDD.t21 VDD 5.73466
+R88 VDD.t13 VDD.t15 25.4035
+R89 VDD.t13 VDD 5.05217
+R90 VDD.t15 VDD 5.83
+R91 VDD.t3 VDD.t0 26.3637
+R92 VDD.t3 VDD 5.76673
+R93 VDD.t0 VDD 4.98004
+R94 VDD.t17 VDD.t15 26.3596
+R95 VDD.t17 VDD 5.73419
+R96 VDD.t32 VDD.t25 52.51
+R97 VDD.t19 VDD.t17 26.3596
+R98 VDD.t19 VDD 11.4679
+R99 VDD.t21 VDD.t19 26.3596
+R100 VDD.t19 VDD 11.4679
+R101 VDD.t7 VDD.t5 26.365
+R102 VDD.t7 VDD 11.4658
+R103 VDD.t5 VDD 5.76625
+R104 VDD.t9 VDD.t7 26.365
+R105 VDD.t7 VDD 11.4658
+R106 VDD.t5 VDD.t3 26.0217
+R107 VDD.t42 VDD.t46 6.64736
+R108 VDD VDD.t46 9.85006
+R109 VDD VDD.t39 1.98122
+R110 VDD.t46 VDD.t39 2.15672
+R111 VDD.t32 VDD.n4 3.54439
+R112 VDD.t25 VDD.t83 23372.7
+R113 VDD.t83 VDD.n4 901.681
+R114 VDD.t83 VDD.t32 1795.77
+C0 VDD vswitch_d 0.70135f
+C1 VDD vswitch 0.2875f
+C2 VDD high_side_vov 31.7057f
+C3 VDD low_side_Vbias 0.59767f
+C4 VDD high_side_Vbias 8.25748f
+C5 VDD low_side_vov 0.59865f
+C6 VDD ibias 0.13256f
+C7 vswitch_d vswitch 22.1482f
+C8 vswitch_d high_side_Vbias 0.12591f
+C9 vswitch_d low_side_vov 22.4688f
+C10 vswitch high_side_Vbias 0.06759f
+C11 vswitch low_side_vov 4.49378f
+C12 high_side_vov low_side_Vbias 3.68887f
+C13 high_side_vov high_side_Vbias 0.04064f
+C14 high_side_vov low_side_vov 0.02057f
+C15 high_side_vov ibias 1.85398f
+C16 low_side_Vbias high_side_Vbias 1.20532f
+C17 low_side_Vbias low_side_vov 2.36582f
+C18 low_side_Vbias ibias 0.02613f
+C19 low_side_Vbias pbat 0.29984f
+C20 high_side_Vbias low_side_vov 1.96608f
+C21 high_side_Vbias ibias 0.01396f
+C22 high_side_Vbias pbat 0.34047f
+C23 low_side_vov pbat 2.57399f
+C24 pbat VSS 4.99247f
+C25 ibias VSS 11.3931f
+C26 low_side_vov VSS 28.1681f
+C27 high_side_Vbias VSS 4.3829f
+C28 low_side_Vbias VSS 10.5837f
+C29 high_side_vov VSS 1.61587f
+C30 vswitch VSS 2.96096f
+C31 vswitch_d VSS 22.9798f
+C32 VDD VSS 14.7187f
+C33 VDD.t39 VSS 1.22596f
+C34 VDD.n0 VSS 2.15329f
+C35 VDD.n1 VSS 2.23516f
+C36 VDD.n2 VSS 1.67343f
+C37 VDD.t42 VSS 0.73466f
+C38 VDD.t51 VSS 0.31833f
+C39 VDD.t64 VSS 0.47988f
+C40 VDD.n3 VSS 1.7435f
+C41 VDD.t32 VSS 1.93159f
+C42 VDD.n4 VSS 3.98969f
+C43 VDD.n5 VSS 1.69601f
+C44 VDD.t26 VSS 1.13989f
+C45 VDD.t33 VSS 0.36039f
+C46 VDD.t38 VSS 2.14743f
+C47 VDD.t71 VSS 2.15315f
+C48 VDD.t5 VSS 0.18427f
+C49 VDD.t15 VSS 0.18603f
+C50 VDD.t25 VSS 1.05901f
+C51 VDD.t83 VSS 0.4324f
+C52 VDD.t77 VSS 1.60914f
+C53 VDD.t1 VSS 1.70984f
+C54 VDD.t14 VSS 2.15531f
+C55 VDD.t21 VSS 0.18335f
+C56 VDD.t17 VSS 0.18334f
+C57 VDD.t19 VSS 0.18334f
+C58 VDD.t49 VSS 0.33098f
+C59 VDD.t47 VSS 0.25381f
+C60 VDD.t46 VSS 0.44214f
+C61 VDD.t62 VSS 0.31724f
+C62 VDD.t59 VSS 0.3576f
+C63 VDD.t11 VSS 0.18161f
+C64 VDD.t9 VSS 0.18514f
+C65 VDD.t7 VSS 0.18332f
+C66 VDD.t23 VSS 0.17981f
+C67 VDD.t36 VSS 0.28587f
+C68 VDD.t13 VSS 0.1825f
+C69 VDD.t3 VSS 0.18428f
+C70 VDD.t0 VSS 0.17981f
+C71 VDD.t45 VSS 2.21901f
+C72 VDD.t52 VSS 0.25769f
+C73 VDD.t58 VSS 2.15029f
+C74 VDD.t65 VSS 2.1417f
+.ends
+

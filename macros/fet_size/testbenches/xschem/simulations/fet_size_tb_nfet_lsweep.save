@@ -1,0 +1,12 @@
+* Place this .save file with a .include line in your testbench
+
+.save @m.xm7.m0[id]
+.save @m.xm7.m0[gm]
+.save @m.xm7.m0[gds]
+.save @m.xm7.m0[vth]
+.save @m.xm7.m0[vgs]
+.save @m.xm7.m0[vdsat]
+.save @m.xm7.m0[vds]
+.save @m.xm7.m0[cgg]
+.save @m.xm7.m0[cgso]
+.save @m.xm7.m0[cgdo]

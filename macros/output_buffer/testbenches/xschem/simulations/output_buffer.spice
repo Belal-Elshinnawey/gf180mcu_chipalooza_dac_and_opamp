@@ -1,0 +1,218 @@
+** sch_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/output_buffer/schematic/xschem/output_buffer.sch
+**.subckt output_buffer vin vout pbat nbat high_side_vov VDD VSS vswitch_d
+*.iopin vin
+*.iopin vout
+*.iopin pbat
+*.iopin nbat
+*.iopin high_side_vov
+*.iopin VDD
+*.iopin VSS
+*.iopin vswitch_d
+x1[14] vout pbat VDD VDD pfet_unit
+x1[13] vout pbat VDD VDD pfet_unit
+x1[12] vout pbat VDD VDD pfet_unit
+x1[11] vout pbat VDD VDD pfet_unit
+x1[10] vout pbat VDD VDD pfet_unit
+x1[9] vout pbat VDD VDD pfet_unit
+x1[8] vout pbat VDD VDD pfet_unit
+x1[7] vout pbat VDD VDD pfet_unit
+x1[6] vout pbat VDD VDD pfet_unit
+x1[5] vout pbat VDD VDD pfet_unit
+x1[4] vout pbat VDD VDD pfet_unit
+x1[3] vout pbat VDD VDD pfet_unit
+x1[2] vout pbat VDD VDD pfet_unit
+x1[1] vout pbat VDD VDD pfet_unit
+x1[0] vout pbat VDD VDD pfet_unit
+x2[15] vout nbat VSS VSS nfet_unit
+x2[14] vout nbat VSS VSS nfet_unit
+x2[13] vout nbat VSS VSS nfet_unit
+x2[12] vout nbat VSS VSS nfet_unit
+x2[11] vout nbat VSS VSS nfet_unit
+x2[10] vout nbat VSS VSS nfet_unit
+x2[9] vout nbat VSS VSS nfet_unit
+x2[8] vout nbat VSS VSS nfet_unit
+x2[7] vout nbat VSS VSS nfet_unit
+x2[6] vout nbat VSS VSS nfet_unit
+x2[5] vout nbat VSS VSS nfet_unit
+x2[4] vout nbat VSS VSS nfet_unit
+x2[3] vout nbat VSS VSS nfet_unit
+x2[2] vout nbat VSS VSS nfet_unit
+x2[1] vout nbat VSS VSS nfet_unit
+x2[0] vout nbat VSS VSS nfet_unit
+x19[35] pbat high_side_vov VDD VDD pfet_long
+x19[34] pbat high_side_vov VDD VDD pfet_long
+x19[33] pbat high_side_vov VDD VDD pfet_long
+x19[32] pbat high_side_vov VDD VDD pfet_long
+x19[31] pbat high_side_vov VDD VDD pfet_long
+x19[30] pbat high_side_vov VDD VDD pfet_long
+x19[29] pbat high_side_vov VDD VDD pfet_long
+x19[28] pbat high_side_vov VDD VDD pfet_long
+x19[27] pbat high_side_vov VDD VDD pfet_long
+x19[26] pbat high_side_vov VDD VDD pfet_long
+x19[25] pbat high_side_vov VDD VDD pfet_long
+x19[24] pbat high_side_vov VDD VDD pfet_long
+x19[23] pbat high_side_vov VDD VDD pfet_long
+x19[22] pbat high_side_vov VDD VDD pfet_long
+x19[21] pbat high_side_vov VDD VDD pfet_long
+x19[20] pbat high_side_vov VDD VDD pfet_long
+x19[19] pbat high_side_vov VDD VDD pfet_long
+x19[18] pbat high_side_vov VDD VDD pfet_long
+x19[17] pbat high_side_vov VDD VDD pfet_long
+x19[16] pbat high_side_vov VDD VDD pfet_long
+x19[15] pbat high_side_vov VDD VDD pfet_long
+x19[14] pbat high_side_vov VDD VDD pfet_long
+x19[13] pbat high_side_vov VDD VDD pfet_long
+x19[12] pbat high_side_vov VDD VDD pfet_long
+x19[11] pbat high_side_vov VDD VDD pfet_long
+x19[10] pbat high_side_vov VDD VDD pfet_long
+x19[9] pbat high_side_vov VDD VDD pfet_long
+x19[8] pbat high_side_vov VDD VDD pfet_long
+x19[7] pbat high_side_vov VDD VDD pfet_long
+x19[6] pbat high_side_vov VDD VDD pfet_long
+x19[5] pbat high_side_vov VDD VDD pfet_long
+x19[4] pbat high_side_vov VDD VDD pfet_long
+x19[3] pbat high_side_vov VDD VDD pfet_long
+x19[2] pbat high_side_vov VDD VDD pfet_long
+x19[1] pbat high_side_vov VDD VDD pfet_long
+x19[0] pbat high_side_vov VDD VDD pfet_long
+x7[35] vswitch_d high_side_vov VDD VDD pfet_long
+x7[34] vswitch_d high_side_vov VDD VDD pfet_long
+x7[33] vswitch_d high_side_vov VDD VDD pfet_long
+x7[32] vswitch_d high_side_vov VDD VDD pfet_long
+x7[31] vswitch_d high_side_vov VDD VDD pfet_long
+x7[30] vswitch_d high_side_vov VDD VDD pfet_long
+x7[29] vswitch_d high_side_vov VDD VDD pfet_long
+x7[28] vswitch_d high_side_vov VDD VDD pfet_long
+x7[27] vswitch_d high_side_vov VDD VDD pfet_long
+x7[26] vswitch_d high_side_vov VDD VDD pfet_long
+x7[25] vswitch_d high_side_vov VDD VDD pfet_long
+x7[24] vswitch_d high_side_vov VDD VDD pfet_long
+x7[23] vswitch_d high_side_vov VDD VDD pfet_long
+x7[22] vswitch_d high_side_vov VDD VDD pfet_long
+x7[21] vswitch_d high_side_vov VDD VDD pfet_long
+x7[20] vswitch_d high_side_vov VDD VDD pfet_long
+x7[19] vswitch_d high_side_vov VDD VDD pfet_long
+x7[18] vswitch_d high_side_vov VDD VDD pfet_long
+x7[17] vswitch_d high_side_vov VDD VDD pfet_long
+x7[16] vswitch_d high_side_vov VDD VDD pfet_long
+x7[15] vswitch_d high_side_vov VDD VDD pfet_long
+x7[14] vswitch_d high_side_vov VDD VDD pfet_long
+x7[13] vswitch_d high_side_vov VDD VDD pfet_long
+x7[12] vswitch_d high_side_vov VDD VDD pfet_long
+x7[11] vswitch_d high_side_vov VDD VDD pfet_long
+x7[10] vswitch_d high_side_vov VDD VDD pfet_long
+x7[9] vswitch_d high_side_vov VDD VDD pfet_long
+x7[8] vswitch_d high_side_vov VDD VDD pfet_long
+x7[7] vswitch_d high_side_vov VDD VDD pfet_long
+x7[6] vswitch_d high_side_vov VDD VDD pfet_long
+x7[5] vswitch_d high_side_vov VDD VDD pfet_long
+x7[4] vswitch_d high_side_vov VDD VDD pfet_long
+x7[3] vswitch_d high_side_vov VDD VDD pfet_long
+x7[2] vswitch_d high_side_vov VDD VDD pfet_long
+x7[1] vswitch_d high_side_vov VDD VDD pfet_long
+x7[0] vswitch_d high_side_vov VDD VDD pfet_long
+x2 vin vout pbat nbat vswitch_d net1 buffer_body
+* noconn #net1
+**.ends
+
+* expanding   symbol:  /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/schematic/xschem/pfet_unit.sym # of
+*+ pins=4
+** sym_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/schematic/xschem/pfet_unit.sym
+** sch_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/schematic/xschem/pfet_unit.sch
+.subckt pfet_unit D G S B
+*.iopin G
+*.iopin S
+*.iopin B
+*.iopin D
+XM1 D G S B pfet_03v3 L=0.28u W=1.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/schematic/xschem/nfet_unit.sym # of
+*+ pins=4
+** sym_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/schematic/xschem/nfet_unit.sym
+** sch_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/schematic/xschem/nfet_unit.sch
+.subckt nfet_unit D G S B
+*.iopin G
+*.iopin D
+*.iopin B
+*.iopin S
+XM1 D G S B nfet_03v3 L=0.5u W=1.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/schematic/xschem/pfet_long.sym # of
+*+ pins=4
+** sym_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/schematic/xschem/pfet_long.sym
+** sch_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/schematic/xschem/pfet_long.sch
+.subckt pfet_long D G S B
+*.iopin G
+*.iopin S
+*.iopin B
+*.iopin D
+XM1 D G S B pfet_03v3 L=1.5u W=1.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+.ends
+
+
+* expanding   symbol:  buffer_body.sym # of pins=6
+** sym_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/output_buffer/schematic/xschem/buffer_body.sym
+** sch_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/output_buffer/schematic/xschem/buffer_body.sch
+.subckt buffer_body vin vout pbat nbat body_high body_low
+*.iopin vin
+*.iopin vout
+*.iopin body_high
+*.iopin body_low
+*.iopin pbat
+*.iopin nbat
+x2[8] pbat body_high vout vin nfet_unit
+x2[7] pbat body_high vout vin nfet_unit
+x2[6] pbat body_high vout vin nfet_unit
+x2[5] pbat body_high vout vin nfet_unit
+x2[4] pbat body_high vout vin nfet_unit
+x2[3] pbat body_high vout vin nfet_unit
+x2[2] pbat body_high vout vin nfet_unit
+x2[1] pbat body_high vout vin nfet_unit
+x2[0] pbat body_high vout vin nfet_unit
+x3[13] nbat body_low vout vin pfet_unit
+x3[12] nbat body_low vout vin pfet_unit
+x3[11] nbat body_low vout vin pfet_unit
+x3[10] nbat body_low vout vin pfet_unit
+x3[9] nbat body_low vout vin pfet_unit
+x3[8] nbat body_low vout vin pfet_unit
+x3[7] nbat body_low vout vin pfet_unit
+x3[6] nbat body_low vout vin pfet_unit
+x3[5] nbat body_low vout vin pfet_unit
+x3[4] nbat body_low vout vin pfet_unit
+x3[3] nbat body_low vout vin pfet_unit
+x3[2] nbat body_low vout vin pfet_unit
+x3[1] nbat body_low vout vin pfet_unit
+x3[0] nbat body_low vout vin pfet_unit
+x6[13] body_low body_low vout vout pfet_unit
+x6[12] body_low body_low vout vout pfet_unit
+x6[11] body_low body_low vout vout pfet_unit
+x6[10] body_low body_low vout vout pfet_unit
+x6[9] body_low body_low vout vout pfet_unit
+x6[8] body_low body_low vout vout pfet_unit
+x6[7] body_low body_low vout vout pfet_unit
+x6[6] body_low body_low vout vout pfet_unit
+x6[5] body_low body_low vout vout pfet_unit
+x6[4] body_low body_low vout vout pfet_unit
+x6[3] body_low body_low vout vout pfet_unit
+x6[2] body_low body_low vout vout pfet_unit
+x6[1] body_low body_low vout vout pfet_unit
+x6[0] body_low body_low vout vout pfet_unit
+x10[8] body_high body_high vout vout nfet_unit
+x10[7] body_high body_high vout vout nfet_unit
+x10[6] body_high body_high vout vout nfet_unit
+x10[5] body_high body_high vout vout nfet_unit
+x10[4] body_high body_high vout vout nfet_unit
+x10[3] body_high body_high vout vout nfet_unit
+x10[2] body_high body_high vout vout nfet_unit
+x10[1] body_high body_high vout vout nfet_unit
+x10[0] body_high body_high vout vout nfet_unit
+.ends
+
+.end

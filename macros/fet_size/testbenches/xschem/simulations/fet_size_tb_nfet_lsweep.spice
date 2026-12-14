@@ -1,0 +1,50 @@
+** sch_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/fet_size/testbenches/xschem/fet_size_tb_nfet_lsweep.sch
+**.subckt fet_size_tb_nfet_lsweep
+VG G GND 1.0
+VD D GND 1.65
+XM7 D G GND GND nfet_03v3 L=Lval W=Wval nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+**** begin user architecture code
+
+.include /foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+
+
+
+.param Lval=0.28u
+.param Wval=0.3u
+.control
+save all
+let n = 456
+let l_v   = unitvec(n)
+let w_v   = unitvec(n)
+let gm_v  = unitvec(n)
+let gds_v = unitvec(n)
+let cgs_v = unitvec(n)
+let id_v  = unitvec(n)
+let i = 0
+foreach wval 0.3u 0.4u 0.5u 0.6u 0.75u 0.9u 1.0u 1.25u 1.5u 1.75u 2.0u 2.25u 2.5u 2.75u 3.0u 3.5u 4.0u 4.5u 5.0u
+  alterparam Wval = $wval
+  foreach lval 0.28u 0.35u 0.4u 0.5u 0.6u 0.7u 0.8u 0.9u 1.0u 1.1u 1.25u 1.4u 1.5u 1.65u 1.8u 2.0u 2.25u 2.5u 2.75u 3.0u 3.5u 4.0u 4.5u 5.0u
+    alterparam Lval = $lval
+    reset
+    op
+    let l_v[i]   = @m.xm7.m0[l]
+    let w_v[i]   = @m.xm7.m0[w]
+    let gm_v[i]  = @m.xm7.m0[gm]
+    let id_v[i]  = @m.xm7.m0[id]
+    let gds_v[i] = @m.xm7.m0[gds]
+    let cgs_v[i] = @m.xm7.m0[cgs]
+    let i = i + 1
+  end
+end
+set wr_vecnames
+set wr_singlescale
+wrdata ../plot_simulations/data/fet_size_tb_nfet_lsweep.txt w_v gm_v gds_v cgs_v id_v vs l_v
+.endc
+
+
+**** end user architecture code
+**.ends
+.GLOBAL GND
+.end

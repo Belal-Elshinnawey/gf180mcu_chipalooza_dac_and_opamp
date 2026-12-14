@@ -1,0 +1,1591 @@
+* PEX produced on Sat Dec 12 02:57:35 PM CET 2026 using /foss/tools/sak/sak-pex.sh with m=3 and s=1 (extresist threshold=10000 mOhm, minres=1000 mOhm, mindelay=1 ps)
+* NGSPICE file created from output_buffer_pex.ext - technology: gf180mcuD
+
+.subckt output_buffer_pex vin vout VDD VSS high_side_vov high_side_Vbias
++ low_side_Vbias low_side_vov pbat vswitch_d
+X0 vswitch_d high_side_vov VDD.t64 VDD.t61 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X1 VSS.t84 buffer_body_0.nbat vout.t92 VSS.t86 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X2 vout.t20 a_21023_n5742.t50 VSS.t12 VSS.t42 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X3 VSS.t100 low_side_vov buffer_body_0.body_low VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X4 vout.t10 a_21023_n5742.t30 VSS.t12 VSS.t22 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X5 vout.t89 buffer_body_0.body_low buffer_body_0.nbat vin.t3 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X6 vout.t60 a_21164_90# VDD.t1 VDD.t31 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X7 VDD.t1 a_21164_90# vout.t63 VDD.t41 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X8 vout.t75 buffer_body_0.body_low buffer_body_0.body_low vout.t87 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X9 vout.t22 a_21023_n5742.t52 VSS.t12 VSS.t42 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X10 buffer_body_0.body_low low_side_vov VSS.t152 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X11 VSS.t103 low_side_vov buffer_body_0.body_low VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X12 VSS.t74 buffer_body_0.nbat vout.t91 VSS.t76 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X13 pbat vswitch_d vout.t89 vin.t20 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X14 vout.t12 a_21023_n5742.t32 VSS.t12 VSS.t22 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X15 buffer_body_0.body_low low_side_vov VSS.t137 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X16 VDD high_side_vov pbat VDD.t95 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X17 VSS.t114 low_side_vov buffer_body_0.body_low VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X18 vout.t24 a_21023_n5742.t54 VSS.t12 VSS.t42 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X19 vout.t14 a_21023_n5742.t34 VSS.t12 VSS.t22 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X20 buffer_body_0.body_low low_side_vov VSS.t149 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X21 vout.t92 buffer_body_0.nbat VSS.t84 VSS.t85 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X22 buffer_body_0.nbat buffer_body_0.body_low vout.t89 vin.t19 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X23 buffer_body_0.body_low buffer_body_0.body_low vout.t75 vout.t84 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X24 vout.t31 a_21023_n5742.t71 VSS.t12 VSS.t62 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X25 vout.t58 a_21164_90# VDD.t1 VDD.t31 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X26 pbat high_side_vov VDD.t73 VDD.t74 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X27 VSS.t138 low_side_vov buffer_body_0.body_low VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X28 pbat vswitch_d vout.t89 vin.t15 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X29 VDD.t78 high_side_vov pbat VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X30 VSS.t111 low_side_vov buffer_body_0.body_low VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X31 VSS.t126 low_side_vov buffer_body_0.body_low VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X32 VDD high_side_vov pbat VDD.t65 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X33 vswitch_d vswitch_d vout.t75 vout.t103 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X34 vswitch_d high_side_vov VDD VDD.t68 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X35 VDD high_side_vov vswitch_d VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X36 vout.t33 a_21023_n5742.t73 VSS.t12 VSS.t62 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X37 buffer_body_0.nbat low_side_vov VSS.t96 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X38 vout.t91 buffer_body_0.nbat VSS.t74 VSS.t75 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X39 vout.t89 vswitch_d pbat vin.t18 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X40 VSS.t162 low_side_vov buffer_body_0.body_low VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X41 vout.t92 buffer_body_0.nbat VSS.t79 VSS.t82 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X42 VDD.t155 pbat vout.t92 VDD.t154 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X43 VDD high_side_vov vswitch_d VDD.t89 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X44 VSS.t136 low_side_vov buffer_body_0.body_low VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X45 VSS.t150 low_side_vov buffer_body_0.body_low VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X46 vout.t35 a_21023_n5742.t75 VSS.t12 VSS.t62 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X47 pbat high_side_vov VDD VDD.t80 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X48 pbat high_side_vov VDD VDD.t92 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X49 buffer_body_0.body_low low_side_vov VSS.t150 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X50 VDD high_side_vov pbat VDD.t83 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X51 buffer_body_0.nbat buffer_body_0.body_low vout.t89 vin.t1 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X52 buffer_body_0.nbat low_side_vov VSS.t114 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X53 vout.t91 buffer_body_0.nbat VSS.t74 VSS.t77 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X54 vout.t61 a_21164_90# VDD.t1 VDD.t31 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X55 vout.t56 a_21164_90# VDD.t1 VDD.t31 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X56 vswitch_d high_side_vov VDD VDD.t86 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X57 VSS.t12 a_21023_n5742.t38 vout.t0 VSS.t32 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X58 buffer_body_0.body_low buffer_body_0.body_low vout.t75 vout.t86 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X59 buffer_body_0.nbat low_side_vov VSS.t93 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X60 buffer_body_0.nbat low_side_vov VSS.t101 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X61 VSS.t113 low_side_vov buffer_body_0.body_low VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X62 VSS.t12 a_21023_n5742.t18 vout.t0 VSS.t11 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X63 vout.t37 a_21023_n5742.t77 VSS.t12 VSS.t62 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X64 vout.t89 vswitch_d pbat vin.t13 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X65 pbat high_side_vov VDD.t64 VDD.t61 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X66 VSS.t148 low_side_vov buffer_body_0.body_low VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X67 vswitch_d vswitch_d vout.t75 vout.t97 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X68 buffer_body_0.nbat low_side_vov VSS.t111 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X69 buffer_body_0.nbat low_side_vov VSS.t126 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X70 VSS.t138 low_side_vov buffer_body_0.body_low VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X71 VDD.t1 a_21164_90# vout.t50 VDD.t21 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X72 VSS.t103 low_side_vov buffer_body_0.nbat VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X73 buffer_body_0.body_low buffer_body_0.body_low vout.t75 vout.t88 pfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.28u
+X74 buffer_body_0.nbat low_side_vov VSS.t96 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X75 VDD.t64 high_side_vov vswitch_d VDD.t95 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X76 buffer_body_0.nbat low_side_vov VSS.t140 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X77 vout.t21 a_21023_n5742.t51 VSS.t12 VSS.t42 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X78 VSS.t161 low_side_vov buffer_body_0.body_low VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X79 vout.t11 a_21023_n5742.t31 VSS.t12 VSS.t22 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X80 vout.t75 vswitch_d vswitch_d vout.t96 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X81 vout.t50 a_21164_90# VDD.t1 VDD.t11 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X82 VSS.t100 low_side_vov buffer_body_0.nbat VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X83 a_21023_n5742.t13 a_21023_n5742.t12 VSS.t7 VSS.t0 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X84 buffer_body_0.nbat low_side_vov VSS.t148 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X85 buffer_body_0.nbat low_side_vov VSS.t113 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X86 vout.t23 a_21023_n5742.t53 VSS.t12 VSS.t42 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X87 VDD.t1 a_21164_90# vout.t48 VDD.t21 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X88 vout.t62 a_21164_90# VDD.t1 VDD.t31 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X89 vswitch_d high_side_vov VDD.t73 VDD.t74 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X90 buffer_body_0.nbat low_side_vov VSS.t150 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X91 VDD.t78 high_side_vov vswitch_d VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X92 VSS.t117 low_side_vov buffer_body_0.nbat VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X93 vout.t13 a_21023_n5742.t33 VSS.t12 VSS.t22 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X94 a_21164_90# buffer_body_0.nbat cap_mim_2f0_m4m5_noshield c_width=32u c_length=32u
+X95 buffer_body_0.nbat low_side_vov VSS.t137 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X96 vout.t25 a_21023_n5742.t55 VSS.t12 VSS.t42 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X97 VSS.t113 low_side_vov buffer_body_0.nbat VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X98 VSS.t128 low_side_vov buffer_body_0.nbat VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X99 VDD.t140 pbat vout.t91 VDD.t139 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X100 vout.t38 a_21164_90# VDD.t1 VDD.t11 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X101 vout pbat VDD.t143 VDD.t144 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X102 vout.t15 a_21023_n5742.t35 VSS.t12 VSS.t22 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X103 VSS.t7 a_21023_n5742.t11 a_21023_n5742.t10 VSS.t0 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X104 VSS.t136 low_side_vov buffer_body_0.nbat VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X105 vout.t36 a_21023_n5742.t76 VSS.t12 VSS.t62 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X106 vout.t48 a_21164_90# VDD.t1 VDD.t11 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X107 VSS.t12 a_21023_n5742.t39 vout.t9 VSS.t32 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X108 VSS.t101 low_side_vov buffer_body_0.nbat VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X109 VDD.t1 a_21164_90# vout.t38 VDD.t41 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X110 vout.t27 a_21023_n5742.t57 VSS.t12 VSS.t42 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X111 VSS.t12 a_21023_n5742.t19 vout.t1 VSS.t11 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X112 VSS.t138 low_side_vov buffer_body_0.nbat VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X113 VSS.t152 low_side_vov buffer_body_0.nbat VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X114 buffer_body_0.body_low low_side_vov VSS.t93 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X115 vout.t17 a_21023_n5742.t37 VSS.t12 VSS.t22 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X116 buffer_body_0.nbat low_side_vov VSS.t153 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X117 VSS.t125 low_side_vov buffer_body_0.nbat VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X118 VDD high_side_vov vswitch_d VDD.t65 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X119 VSS.t148 low_side_vov buffer_body_0.nbat VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X120 buffer_body_0.body_low low_side_vov VSS.t96 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X121 buffer_body_0.body_low low_side_vov VSS.t103 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X122 pbat high_side_vov VDD VDD.t68 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X123 VSS.t122 low_side_vov buffer_body_0.nbat VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X124 VDD high_side_vov pbat VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X125 vout pbat VDD.t146 VDD.t147 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X126 vswitch_d high_side_vov VDD VDD.t61 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X127 VSS.t162 low_side_vov buffer_body_0.nbat VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X128 buffer_body_0.body_low low_side_vov VSS.t117 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X129 VDD.t90 high_side_vov pbat VDD.t89 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X130 a_21164_90# a_21164_90# high_side_Vbias high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X131 VSS.t149 low_side_vov buffer_body_0.nbat VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X132 vswitch_d high_side_vov VDD.t90 VDD.t92 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X133 vswitch_d high_side_vov VDD VDD.t80 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X134 VDD high_side_vov vswitch_d VDD.t83 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X135 buffer_body_0.body_low low_side_vov VSS.t113 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X136 buffer_body_0.body_low low_side_vov VSS.t128 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X137 pbat high_side_vov VDD VDD.t86 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X138 VDD.t1 a_21164_90# vout.t51 VDD.t21 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X139 vout.t63 a_21164_90# VDD.t1 VDD.t31 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X140 VSS.t146 low_side_vov buffer_body_0.nbat VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X141 VDD.t152 pbat vout.t92 VDD.t151 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X142 buffer_body_0.body_low low_side_vov VSS.t100 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X143 vout.t89 buffer_body_0.body_low buffer_body_0.nbat vin.t7 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X144 buffer_body_0.body_low low_side_vov VSS.t97 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X145 VSS.t91 buffer_body_0.nbat vout.t94 VSS.t90 nfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.5u
+X146 VDD high_side_vov pbat VDD.t95 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X147 VSS.t1 a_21023_n5742.t0 a_21023_n5742.t1 VSS.t0 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X148 vout.t38 a_21164_90# VDD.t1 VDD.t11 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X149 VSS.t93 low_side_vov buffer_body_0.body_low VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X150 VSS.t162 low_side_vov buffer_body_0.nbat VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X151 buffer_body_0.body_low low_side_vov VSS.t125 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X152 vout.t51 a_21164_90# VDD.t1 VDD.t11 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X153 VDD.t1 a_21164_90# vout.t55 VDD.t41 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X154 pbat high_side_vov VDD.t64 VDD.t74 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X155 VSS.t101 low_side_vov buffer_body_0.body_low VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X156 VDD.t64 high_side_vov pbat VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X157 buffer_body_0.body_low low_side_vov VSS.t122 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X158 buffer_body_0.body_low low_side_vov VSS.t137 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X159 VDD.t1 a_21164_90# vout.t49 VDD.t21 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X160 VSS.t12 a_21023_n5742.t58 vout.t18 VSS.t52 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X161 buffer_body_0.nbat buffer_body_0.body_low vout.t89 vin.t12 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X162 vout.t26 a_21023_n5742.t56 VSS.t12 VSS.t42 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X163 high_side_Vbias a_21164_90# a_21164_90# high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X164 a_21023_n5742.t16 a_21023_n5742.t15 VSS.t9 VSS.t0 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X165 buffer_body_0.body_low low_side_vov VSS.t140 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X166 vout.t16 a_21023_n5742.t36 VSS.t12 VSS.t22 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X167 VSS.t84 buffer_body_0.nbat vout.t92 VSS.t83 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X168 vout.t75 buffer_body_0.body_low buffer_body_0.body_low vout.t74 pfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.28u
+X169 VSS.t12 a_21023_n5742.t40 vout.t10 VSS.t32 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X170 VSS.t12 a_21023_n5742.t20 vout.t1 VSS.t11 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X171 vout.t49 a_21164_90# VDD.t1 VDD.t11 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X172 VDD.t1 a_21164_90# vout.t38 VDD.t21 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X173 VSS.t104 low_side_vov buffer_body_0.body_low VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X174 vout.t75 vswitch_d vswitch_d vout.t102 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X175 VSS.t125 low_side_vov buffer_body_0.body_low VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X176 VSS.t12 a_21023_n5742.t42 vout.t12 VSS.t32 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X177 VDD.t1 a_21164_90# vout.t47 VDD.t21 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X178 VDD.t1 a_21164_90# vout.t52 VDD.t21 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X179 VSS.t74 buffer_body_0.nbat vout.t90 VSS.t73 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X180 VSS.t12 a_21023_n5742.t22 vout.t3 VSS.t11 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X181 vout.t64 a_21164_90# VDD.t1 VDD.t51 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X182 VSS.t79 buffer_body_0.nbat vout VSS.t81 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X183 VSS.t128 low_side_vov buffer_body_0.body_low VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X184 VSS.t12 a_21023_n5742.t44 vout.t14 VSS.t32 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X185 VDD.t90 high_side_vov vswitch_d VDD.t89 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X186 VSS.t149 low_side_vov buffer_body_0.body_low VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X187 VSS.t12 a_21023_n5742.t24 vout.t5 VSS.t11 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X188 pbat high_side_vov VDD.t90 VDD.t92 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X189 VDD.t137 pbat vout.t90 VDD.t136 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X190 high_side_Vbias a_21164_90# a_21164_90# high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X191 vout.t47 a_21164_90# VDD.t1 VDD.t11 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X192 pbat vswitch_d vout.t89 vin.t11 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X193 vout.t52 a_21164_90# VDD.t1 VDD.t11 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X194 buffer_body_0.nbat low_side_vov VSS.t100 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X195 VSS.t152 low_side_vov buffer_body_0.body_low VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X196 VSS.t9 a_21023_n5742.t14 a_21023_n5742.t13 VSS.t0 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X197 VDD.t66 high_side_vov pbat VDD.t65 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X198 vswitch_d vswitch_d vout.t75 vout.t101 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X199 vout.t89 buffer_body_0.body_low buffer_body_0.nbat vin.t10 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X200 vout.t75 buffer_body_0.body_low buffer_body_0.body_low vout.t79 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X201 vswitch_d high_side_vov VDD.t66 VDD.t68 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X202 buffer_body_0.nbat low_side_vov VSS.t103 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X203 VDD.t73 high_side_vov vswitch_d VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X204 pbat high_side_vov VDD.t62 VDD.t61 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X205 vout.t91 pbat VDD.t140 VDD.t141 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X206 buffer_body_0.nbat low_side_vov VSS.t125 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X207 a_21164_90# a_21164_90# high_side_Vbias high_side_Vbias pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X208 VDD.t1 a_21164_90# vout.t42 VDD.t0 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X209 pbat vswitch_d vout.t89 vin.t6 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X210 VSS.t12 a_21023_n5742.t59 vout.t19 VSS.t52 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X211 pbat high_side_vov VDD VDD.t80 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X212 buffer_body_0.nbat low_side_vov VSS.t128 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X213 VDD.t1 a_21164_90# vout.t38 VDD.t21 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X214 VDD.t1 a_21164_90# vout.t53 VDD.t21 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X215 VDD high_side_vov pbat VDD.t83 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X216 vswitch_d high_side_vov VDD VDD.t74 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X217 vswitch_d high_side_vov VDD VDD.t86 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X218 vswitch_d vswitch_d vout.t75 vout.t99 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X219 VDD high_side_vov vswitch_d VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X220 buffer_body_0.nbat low_side_vov VSS.t138 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X221 a_21164_90# a_21164_90# high_side_Vbias high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X222 vout.t65 a_21164_90# VDD.t1 VDD.t51 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X223 vout.t89 buffer_body_0.body_low buffer_body_0.nbat vin.t14 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X224 VDD high_side_vov vswitch_d VDD.t95 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X225 VDD.t1 a_21164_90# vout.t40 VDD.t0 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X226 vout.t53 a_21164_90# VDD.t1 VDD.t11 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X227 buffer_body_0.body_low buffer_body_0.body_low vout.t75 vout.t76 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X228 vout.t69 a_21164_90# VDD.t1 VDD.t51 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X229 vswitch_d vswitch_d vout.t75 vout.t95 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X230 buffer_body_0.nbat low_side_vov VSS.t136 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X231 buffer_body_0.nbat low_side_vov VSS.t150 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X232 VSS.t3 a_21023_n5742.t4 a_21023_n5742.t5 VSS.t0 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X233 VDD.t149 pbat vout VDD.t148 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X234 VSS.t128 low_side_vov buffer_body_0.nbat VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X235 VSS.t113 low_side_vov buffer_body_0.nbat VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X236 buffer_body_0.nbat buffer_body_0.body_low vout.t89 vin.t8 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X237 buffer_body_0.body_low buffer_body_0.body_low vout.t75 vout.t78 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X238 vout.t75 vswitch_d vswitch_d vout.t98 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X239 VSS.t12 a_21023_n5742.t41 vout.t11 VSS.t32 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X240 VDD.t64 high_side_vov pbat VDD.t89 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X241 vswitch_d high_side_vov VDD.t64 VDD.t92 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X242 VSS.t12 a_21023_n5742.t21 vout.t2 VSS.t11 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X243 vout.t92 pbat VDD.t152 VDD.t153 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X244 VDD.t1 a_21164_90# vout.t59 VDD.t41 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X245 VSS.t152 low_side_vov buffer_body_0.nbat VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X246 VSS.t12 a_21023_n5742.t43 vout.t13 VSS.t32 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X247 a_21023_n5742.t3 a_21023_n5742.t2 VSS.t1 VSS.t0 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X248 VSS.t125 low_side_vov buffer_body_0.nbat VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X249 vout.t67 a_21164_90# VDD.t1 VDD.t51 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X250 VSS.t137 low_side_vov buffer_body_0.nbat VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X251 VSS.t12 a_21023_n5742.t23 vout.t4 VSS.t11 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X252 buffer_body_0.nbat low_side_vov VSS.t138 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X253 VDD.t1 a_21164_90# vout.t54 VDD.t21 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X254 VDD.t66 high_side_vov vswitch_d VDD.t65 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X255 buffer_body_0.body_low low_side_vov VSS.t103 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X256 pbat high_side_vov VDD.t66 VDD.t68 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X257 VDD.t73 high_side_vov pbat VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X258 VSS.t12 a_21023_n5742.t45 vout.t15 VSS.t32 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X259 buffer_body_0.body_low low_side_vov VSS.t94 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X260 buffer_body_0.body_low buffer_body_0.body_low vout.t75 vout.t80 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X261 VSS.t12 a_21023_n5742.t25 vout.t6 VSS.t11 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X262 VSS.t84 buffer_body_0.nbat vout.t93 VSS.t88 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X263 VSS.t149 low_side_vov buffer_body_0.nbat VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X264 vout.t28 a_21023_n5742.t68 VSS.t12 VSS.t62 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X265 VSS.t226 low_side_vov buffer_body_0.nbat VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X266 VSS.t12 a_21023_n5742.t60 vout.t20 VSS.t52 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X267 vout.t92 pbat VDD.t155 VDD.t156 pfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.28u
+X268 VSS.t12 a_21023_n5742.t47 vout.t17 VSS.t32 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X269 VDD.t1 a_21164_90# vout.t57 VDD.t41 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X270 buffer_body_0.body_low low_side_vov VSS.t128 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X271 VDD.t1 a_21164_90# vout.t43 VDD.t0 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X272 vout.t54 a_21164_90# VDD.t1 VDD.t11 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X273 buffer_body_0.body_low low_side_vov VSS.t100 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X274 buffer_body_0.body_low low_side_vov VSS.t113 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X275 VSS.t12 a_21023_n5742.t27 vout.t8 VSS.t11 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X276 VSS.t126 low_side_vov buffer_body_0.nbat VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X277 VSS.t12 a_21023_n5742.t62 vout.t22 VSS.t52 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X278 vout.t94 buffer_body_0.nbat VSS.t84 VSS.t89 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X279 vout.t75 buffer_body_0.body_low buffer_body_0.body_low vout.t77 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X280 buffer_body_0.body_low low_side_vov VSS.t125 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X281 VSS.t12 a_21023_n5742.t64 vout.t24 VSS.t52 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X282 vswitch_d high_side_vov VDD.t62 VDD.t61 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X283 VSS.t150 low_side_vov buffer_body_0.nbat VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X284 buffer_body_0.body_low buffer_body_0.body_low vout.t75 vout.t82 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X285 buffer_body_0.nbat buffer_body_0.body_low vout.t89 vin.t16 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X286 vswitch_d high_side_vov VDD.t78 VDD.t80 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X287 vout.t93 buffer_body_0.nbat VSS.t84 VSS.t87 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X288 buffer_body_0.body_low low_side_vov VSS.t136 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X289 VSS.t101 low_side_vov buffer_body_0.body_low VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X290 VDD.t85 high_side_vov vswitch_d VDD.t83 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X291 VDD.t1 a_21164_90# vout.t41 VDD.t0 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X292 buffer_body_0.body_low low_side_vov VSS.t101 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X293 pbat high_side_vov VDD.t85 VDD.t86 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X294 pbat high_side_vov VDD VDD.t74 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X295 vout.t70 a_21164_90# VDD.t1 VDD.t51 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X296 VDD high_side_vov pbat VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X297 buffer_body_0.body_low low_side_vov VSS.t138 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X298 buffer_body_0.body_low low_side_vov VSS.t152 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X299 VDD.t143 pbat vout.t91 VDD.t142 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X300 vout.t91 pbat VDD.t137 VDD.t138 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X301 VDD high_side_vov pbat VDD.t95 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X302 VSS.t114 low_side_vov buffer_body_0.body_low VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X303 VSS.t5 a_21023_n5742.t8 a_21023_n5742.t7 VSS.t0 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X304 buffer_body_0.body_low low_side_vov VSS.t126 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X305 vout.t90 buffer_body_0.nbat VSS VSS.t72 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X306 VDD high_side_vov vswitch_d VDD.t89 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X307 pbat high_side_vov VDD VDD.t92 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X308 VSS.t124 low_side_vov buffer_body_0.body_low VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X309 VDD.t1 a_21164_90# vout.t60 VDD.t41 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X310 buffer_body_0.body_low low_side_vov VSS.t149 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X311 VDD.t1 a_21164_90# vout.t39 VDD.t0 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X312 VDD.t1 a_21164_90# vout.t44 VDD.t0 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X313 VDD.t64 high_side_vov pbat VDD.t65 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X314 vout buffer_body_0.nbat VSS.t79 VSS.t80 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X315 vswitch_d high_side_vov VDD.t64 VDD.t68 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X316 vout.t18 a_21023_n5742.t48 VSS.t12 VSS.t42 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X317 vout.t68 a_21164_90# VDD.t1 VDD.t51 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X318 VSS.t126 low_side_vov buffer_body_0.body_low VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X319 VSS.t12 a_21023_n5742.t46 vout.t16 VSS.t32 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X320 VDD.t64 high_side_vov vswitch_d VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X321 VSS.t140 low_side_vov buffer_body_0.body_low VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X322 vout.t29 a_21023_n5742.t69 VSS.t12 VSS.t62 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X323 buffer_body_0.body_low low_side_vov VSS.t146 VSS.t141 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X324 vout.t0 a_21023_n5742.t28 VSS.t12 VSS.t22 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X325 VSS.t111 low_side_vov buffer_body_0.body_low VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X326 VSS.t12 a_21023_n5742.t26 vout.t7 VSS.t11 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.5u
+X327 VDD.t146 pbat vout VDD.t145 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X328 VSS.t148 low_side_vov buffer_body_0.body_low VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X329 buffer_body_0.nbat low_side_vov VSS.t97 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X330 vout.t89 vswitch_d pbat vin.t9 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X331 VSS.t150 low_side_vov buffer_body_0.body_low VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X332 vout.t75 buffer_body_0.body_low buffer_body_0.body_low vout.t81 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X333 buffer_body_0.nbat low_side_vov VSS.t93 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X334 VSS.t162 low_side_vov buffer_body_0.body_low VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X335 VDD.t1 a_21164_90# vout.t58 VDD.t41 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X336 VSS.t137 low_side_vov buffer_body_0.body_low VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X337 vout.t75 vswitch_d vswitch_d vout.t100 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X338 a_21164_90# a_21164_90# high_side_Vbias high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X339 vout.t92 pbat VDD.t149 VDD.t150 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X340 buffer_body_0.nbat low_side_vov VSS.t101 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X341 buffer_body_0.nbat low_side_vov VSS.t114 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X342 vout.t66 a_21164_90# VDD.t1 VDD.t51 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X343 vout.t71 a_21164_90# VDD.t1 VDD.t51 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X344 VSS.t129 low_side_vov buffer_body_0.body_low VSS.t123 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X345 buffer_body_0.nbat low_side_vov VSS.t94 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X346 VSS.t79 buffer_body_0.nbat vout.t91 VSS.t78 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X347 buffer_body_0.nbat low_side_vov VSS.t124 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X348 VDD.t1 a_21164_90# vout.t38 VDD.t0 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X349 VSS.t12 a_21023_n5742.t61 vout.t21 VSS.t52 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X350 a_21023_n5742.t7 a_21023_n5742.t6 VSS.t3 VSS.t0 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X351 vout.t89 vswitch_d pbat vin.t4 nfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.5u
+X352 VSS.t148 low_side_vov buffer_body_0.body_low VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X353 pbat high_side_vov VDD.t78 VDD.t80 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X354 buffer_body_0.nbat low_side_vov VSS.t126 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X355 VDD.t85 high_side_vov pbat VDD.t83 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X356 vout.t38 a_21164_90# VDD.t1 VDD.t31 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X357 VSS.t153 low_side_vov buffer_body_0.body_low VSS.t147 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X358 high_side_Vbias a_21164_90# a_21164_90# high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X359 buffer_body_0.nbat low_side_vov VSS.t111 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X360 VDD.t1 a_21164_90# vout.t45 VDD.t0 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X361 vswitch_d high_side_vov VDD.t85 VDD.t86 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X362 VDD.t1 a_21164_90# vout.t61 VDD.t41 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X363 VSS.t12 a_21023_n5742.t63 vout.t23 VSS.t52 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X364 VDD.t1 a_21164_90# vout.t56 VDD.t41 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X365 VSS.t103 low_side_vov buffer_body_0.nbat VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X366 buffer_body_0.nbat low_side_vov VSS.t104 VSS.t105 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X367 VSS.t12 a_21023_n5742.t65 vout.t25 VSS.t52 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X368 pbat high_side_vov VDD.t62 VDD.t61 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X369 a_21023_n5742.t17 pbat cap_mim_2f0_m4m5_noshield c_width=32u c_length=32u
+X370 buffer_body_0.nbat buffer_body_0.body_low vout.t89 vin.t22 pfet_03v3 ad=0.75p pd=4u as=0.435p ps=2.08u w=1.5u l=0.28u
+X371 vout.t19 a_21023_n5742.t49 VSS.t12 VSS.t42 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X372 pbat vswitch_d vout.t89 vin.t2 nfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.5u
+X373 vout.t59 a_21164_90# VDD.t1 VDD.t31 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X374 buffer_body_0.nbat low_side_vov VSS.t129 VSS.t130 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X375 buffer_body_0.nbat low_side_vov VSS.t149 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X376 VSS.t100 low_side_vov buffer_body_0.nbat VSS.t99 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X377 VSS.t12 a_21023_n5742.t67 vout.t27 VSS.t52 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X378 vout.t9 a_21023_n5742.t29 VSS.t12 VSS.t22 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X379 vout.t30 a_21023_n5742.t70 VSS.t12 VSS.t62 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X380 vout.t72 a_21164_90# VDD.t1 VDD.t51 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X381 vswitch_d high_side_vov VDD VDD.t74 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X382 buffer_body_0.nbat low_side_vov VSS.t152 VSS.t154 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X383 VSS.t111 low_side_vov buffer_body_0.nbat VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X384 VDD high_side_vov vswitch_d VDD.t65 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X385 VDD high_side_vov vswitch_d VDD.t77 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X386 pbat high_side_vov VDD VDD.t68 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X387 VDD high_side_vov pbat VDD.t71 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X388 VDD high_side_vov vswitch_d VDD.t95 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X389 vout.t32 a_21023_n5742.t72 VSS.t12 VSS.t62 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X390 VSS.t114 low_side_vov buffer_body_0.nbat VSS.t110 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X391 high_side_Vbias a_21164_90# a_21164_90# high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X392 VDD.t1 a_21164_90# vout.t38 VDD.t0 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X393 VDD high_side_vov pbat VDD.t89 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X394 vout.t90 pbat VDD.t135 VDD.t134 pfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.28u
+X395 vout.t89 buffer_body_0.body_low buffer_body_0.nbat vin.t17 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X396 vout.t75 buffer_body_0.body_low buffer_body_0.body_low vout.t83 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X397 buffer_body_0.nbat buffer_body_0.body_low vout.t89 vin.t5 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X398 vswitch_d high_side_vov VDD VDD.t92 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X399 VSS.t137 low_side_vov buffer_body_0.nbat VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X400 vout.t57 a_21164_90# VDD.t1 VDD.t31 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X401 VDD.t1 a_21164_90# vout.t62 VDD.t41 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X402 vout.t55 a_21164_90# VDD.t1 VDD.t31 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X403 vout.t34 a_21023_n5742.t74 VSS.t12 VSS.t62 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.5u
+X404 VDD.t1 a_21164_90# vout.t46 VDD.t0 pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X405 high_side_Vbias a_21164_90# a_21164_90# high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=0.28u
+X406 VSS.t140 low_side_vov buffer_body_0.nbat VSS.t135 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X407 buffer_body_0.body_low low_side_vov VSS.t94 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X408 VSS.t148 low_side_vov buffer_body_0.nbat VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X409 buffer_body_0.body_low low_side_vov VSS.t97 VSS.t92 nfet_03v3 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.5u
+X410 vswitch_d high_side_vov VDD.t64 VDD.t80 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X411 VDD.t64 high_side_vov vswitch_d VDD.t83 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X412 VSS.t162 low_side_vov buffer_body_0.nbat VSS.t159 nfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.5u
+X413 vout.t89 buffer_body_0.body_low buffer_body_0.nbat vin.t21 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X414 vout.t89 buffer_body_0.body_low buffer_body_0.nbat vin.t0 pfet_03v3 ad=0.435p pd=2.08u as=0.75p ps=4u w=1.5u l=0.28u
+X415 vout.t75 buffer_body_0.body_low buffer_body_0.body_low vout.t85 pfet_03v3 ad=0.435p pd=2.08u as=0.435p ps=2.08u w=1.5u l=0.28u
+X416 buffer_body_0.body_low low_side_vov VSS.t111 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X417 pbat high_side_vov VDD.t64 VDD.t86 pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X418 a_21164_90# a_21164_90# high_side_Vbias high_side_Vbias pfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.28u
+X419 a_21023_n5742.t10 a_21023_n5742.t9 VSS.t5 VSS.t0 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+X420 buffer_body_0.body_low low_side_vov VSS.t114 VSS.t116 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.5u
+X421 vout.t73 a_21164_90# VDD.t1 VDD.t51 pfet_03v3 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=0.28u
+X422 VSS.t12 a_21023_n5742.t66 vout.t26 VSS.t52 nfet_03v3 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=0.5u
+R0 vout.t95 vout.t96 883.019
+R1 vout.t96 vout.t97 883.019
+R2 vout.t97 vout.t98 883.019
+R3 vout.t98 vout.t99 883.019
+R4 vout.t99 vout.t100 883.019
+R5 vout.t100 vout.t101 883.019
+R6 vout.t101 vout.t102 883.019
+R7 vout.t102 vout.t103 883.019
+R8 vout.t76 vout.t74 242.255
+R9 vout.t77 vout.t76 242.255
+R10 vout.t78 vout.t77 242.255
+R11 vout.t79 vout.t78 242.255
+R12 vout.t80 vout.t79 242.255
+R13 vout.t81 vout.t80 242.255
+R14 vout.t82 vout.t81 242.255
+R15 vout.t83 vout.t82 242.255
+R16 vout.t84 vout.t83 242.255
+R17 vout.t85 vout.t84 242.255
+R18 vout.t86 vout.t85 242.255
+R19 vout.t87 vout.t86 242.255
+R20 vout.t88 vout.t87 242.255
+R21 vout vout.t37 2.2505
+R22 vout vout.t31 2.2505
+R23 vout.t32 vout 2.2505
+R24 vout.t33 vout 2.2505
+R25 vout vout.t34 2.2505
+R26 vout.t35 vout 2.2505
+R27 vout.t36 vout 2.2505
+R28 vout vout.t64 2.2505
+R29 vout.t65 vout 2.2505
+R30 vout.t66 vout 2.2505
+R31 vout vout.t67 2.2505
+R32 vout.t68 vout 2.2505
+R33 vout.t69 vout 2.2505
+R34 vout vout.t70 2.2505
+R35 vout.t73 vout.t46 1.5485
+R36 vout vout.t91 1.01095
+R37 vout vout.t94 2.27183
+R38 vout.t1 vout.t0 0.714605
+R39 vout.t18 vout.t0 0.700395
+R40 vout.t28 vout.t18 0.695126
+R41 vout.t91 vout.t90 0.556864
+R42 vout.t8 vout.t7 0.484605
+R43 vout.t14 vout.t15 0.484605
+R44 vout.t6 vout.t5 0.484605
+R45 vout.t5 vout.t4 0.484605
+R46 vout.t2 vout.t3 0.484605
+R47 vout.t2 vout.t1 0.484605
+R48 vout.t20 vout.t19 0.484605
+R49 vout.t10 vout.t9 0.484605
+R50 vout.t11 vout.t10 0.484605
+R51 vout.t12 vout.t11 0.484605
+R52 vout.t21 vout.t20 0.484605
+R53 vout.t22 vout.t21 0.484605
+R54 vout.t23 vout.t22 0.484605
+R55 vout.t13 vout.t12 0.484605
+R56 vout.t4 vout.t3 0.484605
+R57 vout.t14 vout.t13 0.484605
+R58 vout.t24 vout.t23 0.484605
+R59 vout.t25 vout.t24 0.484605
+R60 vout.t26 vout.t25 0.484605
+R61 vout.t16 vout.t15 0.484605
+R62 vout.t7 vout.t6 0.484605
+R63 vout.t17 vout.t16 0.484605
+R64 vout.t27 vout.t26 0.484605
+R65 vout.t19 vout.t18 0.481289
+R66 vout.t47 vout.t48 0.475132
+R67 vout.t40 vout.t41 0.475132
+R68 vout.t49 vout.t50 0.475132
+R69 vout.t42 vout.t43 0.475132
+R70 vout.t51 vout.t52 0.475132
+R71 vout.t44 vout.t45 0.475132
+R72 vout.t63 vout.t62 0.475132
+R73 vout.t62 vout.t61 0.475132
+R74 vout.t54 vout.t53 0.475132
+R75 vout.t61 vout.t60 0.475132
+R76 vout.t53 vout.t52 0.475132
+R77 vout.t60 vout.t59 0.475132
+R78 vout.t44 vout.t43 0.475132
+R79 vout.t59 vout.t58 0.475132
+R80 vout.t51 vout.t50 0.475132
+R81 vout.t58 vout.t57 0.475132
+R82 vout.t42 vout.t41 0.475132
+R83 vout.t57 vout.t56 0.475132
+R84 vout.t49 vout.t48 0.475132
+R85 vout.t56 vout.t55 0.475132
+R86 vout.t40 vout.t39 0.475132
+R87 vout.t7 vout.t16 0.4595
+R88 vout.t16 vout.t26 0.4595
+R89 vout.t27 vout.t17 0.392957
+R90 vout.t15 vout.t6 0.4595
+R91 vout.t15 vout.t25 0.4595
+R92 vout.t14 vout.t5 0.4595
+R93 vout.t24 vout.t14 0.4595
+R94 vout.t4 vout.t13 0.4595
+R95 vout.t13 vout.t23 0.4595
+R96 vout.t3 vout.t12 0.4595
+R97 vout.t12 vout.t22 0.4595
+R98 vout.t11 vout.t2 0.4595
+R99 vout.t21 vout.t11 0.4595
+R100 vout.t1 vout.t10 0.4595
+R101 vout.t10 vout.t20 0.4595
+R102 vout.t9 vout.t19 0.4595
+R103 vout.t45 vout.t53 0.3605
+R104 vout.t53 vout.t62 0.3605
+R105 vout.t54 vout.t63 0.3605
+R106 vout.t52 vout.t44 0.3605
+R107 vout.t52 vout.t61 0.3605
+R108 vout.t43 vout.t51 0.3605
+R109 vout.t51 vout.t60 0.3605
+R110 vout.t50 vout.t42 0.3605
+R111 vout.t50 vout.t59 0.3605
+R112 vout.t41 vout.t49 0.3605
+R113 vout.t49 vout.t58 0.3605
+R114 vout.t48 vout.t40 0.3605
+R115 vout.t48 vout.t57 0.3605
+R116 vout.t47 vout.t56 0.3605
+R117 vout.t92 vout.t93 0.282506
+R118 vout.t9 vout.t0 0.118411
+R119 vout vout.t92 0.257282
+R120 vout.t92 vout.t94 0.128507
+R121 vout.t38 vout.t64 0.778643
+R122 vout.t38 vout.t55 0.143486
+R123 vout.t89 vout.t75 3.51069
+R124 vout.t90 vout.t89 2.77813
+R125 vout.t88 vout.t75 345.257
+R126 vout.t74 vout.t75 345.053
+R127 vout.t103 vout.t75 1115.42
+R128 vout.t95 vout.t75 1083.45
+R129 vout.t38 vout.t39 1.08686
+R130 vout.t38 vout.t47 0.788495
+R131 vout.t39 vout.t47 0.321421
+R132 vout.t65 vout.t64 0.6206
+R133 vout.t65 vout.t55 0.9545
+R134 vout.t64 vout.t55 0.9545
+R135 vout.t46 vout.t54 0.777816
+R136 vout.t46 vout.t45 1.02533
+R137 vout.t54 vout.t45 1.55513
+R138 vout.t71 vout.t62 0.9545
+R139 vout.t71 vout.t72 0.587948
+R140 vout.t62 vout.t72 0.9545
+R141 vout.t73 vout.t63 0.9545
+R142 vout.t73 vout.t72 0.588847
+R143 vout.t63 vout.t72 0.9545
+R144 vout.t71 vout.t70 0.6206
+R145 vout.t71 vout.t61 0.9545
+R146 vout.t70 vout.t61 0.9545
+R147 vout.t68 vout.t67 0.6206
+R148 vout.t68 vout.t58 0.9545
+R149 vout.t67 vout.t58 0.9545
+R150 vout.t66 vout.t65 0.6206
+R151 vout.t66 vout.t56 0.9545
+R152 vout.t65 vout.t56 0.9545
+R153 vout.t67 vout.t66 0.6206
+R154 vout.t67 vout.t57 0.9545
+R155 vout.t66 vout.t57 0.9545
+R156 vout.t69 vout.t68 0.6206
+R157 vout.t69 vout.t59 0.9545
+R158 vout.t68 vout.t59 0.9545
+R159 vout.t70 vout.t69 0.6206
+R160 vout.t70 vout.t60 0.9545
+R161 vout.t69 vout.t60 0.9545
+R162 vout.t27 vout.t37 0.668145
+R163 vout.t35 vout.t26 1.18361
+R164 vout.t35 vout.t36 0.612202
+R165 vout.t26 vout.t36 1.1382
+R166 vout.t35 vout.t34 0.612202
+R167 vout.t35 vout.t25 1.1382
+R168 vout.t34 vout.t25 1.18361
+R169 vout.t33 vout.t32 0.612202
+R170 vout.t33 vout.t23 1.1382
+R171 vout.t32 vout.t23 1.18361
+R172 vout.t32 vout.t31 0.612202
+R173 vout.t32 vout.t22 1.1382
+R174 vout.t31 vout.t22 1.18361
+R175 vout.t30 vout.t29 0.598587
+R176 vout.t30 vout.t20 1.1382
+R177 vout.t29 vout.t20 1.18361
+R178 vout.t29 vout.t28 0.605431
+R179 vout.t29 vout.t19 1.13049
+R180 vout.t28 vout.t19 1.19648
+R181 vout.t31 vout.t30 0.612202
+R182 vout.t31 vout.t21 1.1382
+R183 vout.t30 vout.t21 1.18361
+R184 vout.t34 vout.t33 0.612202
+R185 vout.t34 vout.t24 1.1382
+R186 vout.t33 vout.t24 1.18361
+R187 vout.t36 vout.t37 0.612202
+R188 vout.t36 vout.t27 1.18361
+R189 vout.t29 vout 2.99335
+R190 vout.t28 vout 3.10447
+R191 vout.t28 vout.t30 27.8685
+R192 vout vout.t30 2.99335
+R193 vout.t72 vout 5.614
+R194 vout.t73 vout 5.78173
+R195 vout.t73 vout.t71 11.4903
+R196 vout vout.t71 5.614
+R197 vout.t37 vout.t8 7.72194
+R198 vout.t37 vout.t17 3.95704
+R199 vout.t27 vout.t8 5.28359
+R200 vout.t8 vout.t17 0.375878
+R201 vin.t2 vin.t4 883.019
+R202 vin.t4 vin.t6 883.019
+R203 vin.t6 vin.t9 883.019
+R204 vin.t9 vin.t11 883.019
+R205 vin.t11 vin.t13 883.019
+R206 vin.t13 vin.t15 883.019
+R207 vin.t15 vin.t18 883.019
+R208 vin.t18 vin.t20 883.019
+R209 vin.t1 vin.t0 242.255
+R210 vin.t3 vin.t1 242.255
+R211 vin.t5 vin.t3 242.255
+R212 vin.t7 vin.t5 242.255
+R213 vin.t8 vin.t7 242.255
+R214 vin.t10 vin.t8 242.255
+R215 vin.t12 vin.t10 242.255
+R216 vin.t14 vin.t12 242.255
+R217 vin.t16 vin.t14 242.255
+R218 vin.t17 vin.t16 242.255
+R219 vin.t19 vin.t17 242.255
+R220 vin.t21 vin.t19 242.255
+R221 vin.t22 vin.t21 242.255
+R222 vin vin.t20 1115.46
+R223 vin vin.t2 1087.66
+R224 vin vin.t0 346.611
+R225 vin vin.t22 345.072
+R226 a_21023_n5742.t27 a_21023_n5742.n50 28.1785
+R227 a_21023_n5742.n24 a_21023_n5742.t77 28.1785
+R228 a_21023_n5742.t48 a_21023_n5742.n31 18.6885
+R229 a_21023_n5742.t49 a_21023_n5742.n30 18.6885
+R230 a_21023_n5742.t50 a_21023_n5742.n29 18.6885
+R231 a_21023_n5742.t51 a_21023_n5742.n28 18.6885
+R232 a_21023_n5742.t52 a_21023_n5742.n27 18.6885
+R233 a_21023_n5742.t53 a_21023_n5742.n26 18.6885
+R234 a_21023_n5742.t54 a_21023_n5742.n7 18.6885
+R235 a_21023_n5742.n41 a_21023_n5742.t55 18.6885
+R236 a_21023_n5742.t56 a_21023_n5742.n23 18.6885
+R237 a_21023_n5742.n47 a_21023_n5742.t46 18.6885
+R238 a_21023_n5742.n46 a_21023_n5742.t45 18.6885
+R239 a_21023_n5742.n58 a_21023_n5742.t44 18.6885
+R240 a_21023_n5742.n57 a_21023_n5742.t43 18.6885
+R241 a_21023_n5742.n56 a_21023_n5742.t42 18.6885
+R242 a_21023_n5742.n55 a_21023_n5742.t41 18.6885
+R243 a_21023_n5742.n54 a_21023_n5742.t40 18.6885
+R244 a_21023_n5742.n53 a_21023_n5742.t39 18.6885
+R245 a_21023_n5742.n52 a_21023_n5742.t38 18.6885
+R246 a_21023_n5742.t28 a_21023_n5742.n20 18.6885
+R247 a_21023_n5742.t29 a_21023_n5742.n18 18.6885
+R248 a_21023_n5742.t30 a_21023_n5742.n16 18.6885
+R249 a_21023_n5742.t31 a_21023_n5742.n14 18.6885
+R250 a_21023_n5742.t32 a_21023_n5742.n12 18.6885
+R251 a_21023_n5742.t33 a_21023_n5742.n10 18.6885
+R252 a_21023_n5742.t34 a_21023_n5742.n8 18.6885
+R253 a_21023_n5742.n21 a_21023_n5742.t35 18.6885
+R254 a_21023_n5742.n22 a_21023_n5742.t36 18.6885
+R255 a_21023_n5742.n50 a_21023_n5742.t37 18.6885
+R256 a_21023_n5742.t67 a_21023_n5742.n24 18.6885
+R257 a_21023_n5742.t66 a_21023_n5742.n25 18.6885
+R258 a_21023_n5742.n40 a_21023_n5742.t65 18.6885
+R259 a_21023_n5742.n39 a_21023_n5742.t64 18.6885
+R260 a_21023_n5742.n38 a_21023_n5742.t63 18.6885
+R261 a_21023_n5742.n37 a_21023_n5742.t62 18.6885
+R262 a_21023_n5742.n36 a_21023_n5742.t61 18.6885
+R263 a_21023_n5742.n35 a_21023_n5742.t60 18.6885
+R264 a_21023_n5742.n34 a_21023_n5742.t59 18.6885
+R265 a_21023_n5742.n33 a_21023_n5742.t58 18.6885
+R266 a_21023_n5742.n31 a_21023_n5742.t49 18.1045
+R267 a_21023_n5742.n30 a_21023_n5742.t50 18.1045
+R268 a_21023_n5742.n29 a_21023_n5742.t51 18.1045
+R269 a_21023_n5742.n28 a_21023_n5742.t52 18.1045
+R270 a_21023_n5742.n27 a_21023_n5742.t53 18.1045
+R271 a_21023_n5742.n26 a_21023_n5742.t54 18.1045
+R272 a_21023_n5742.t55 a_21023_n5742.n7 18.1045
+R273 a_21023_n5742.n41 a_21023_n5742.t56 18.1045
+R274 a_21023_n5742.n23 a_21023_n5742.t57 18.1045
+R275 a_21023_n5742.n47 a_21023_n5742.t47 18.1045
+R276 a_21023_n5742.t46 a_21023_n5742.n46 18.1045
+R277 a_21023_n5742.n58 a_21023_n5742.t45 18.1045
+R278 a_21023_n5742.t44 a_21023_n5742.n57 18.1045
+R279 a_21023_n5742.t43 a_21023_n5742.n56 18.1045
+R280 a_21023_n5742.t42 a_21023_n5742.n55 18.1045
+R281 a_21023_n5742.t41 a_21023_n5742.n54 18.1045
+R282 a_21023_n5742.t40 a_21023_n5742.n53 18.1045
+R283 a_21023_n5742.t39 a_21023_n5742.n52 18.1045
+R284 a_21023_n5742.n20 a_21023_n5742.t29 18.1045
+R285 a_21023_n5742.n18 a_21023_n5742.t30 18.1045
+R286 a_21023_n5742.n16 a_21023_n5742.t31 18.1045
+R287 a_21023_n5742.n14 a_21023_n5742.t32 18.1045
+R288 a_21023_n5742.n12 a_21023_n5742.t33 18.1045
+R289 a_21023_n5742.n10 a_21023_n5742.t34 18.1045
+R290 a_21023_n5742.t35 a_21023_n5742.n8 18.1045
+R291 a_21023_n5742.t36 a_21023_n5742.n21 18.1045
+R292 a_21023_n5742.t37 a_21023_n5742.n22 18.1045
+R293 a_21023_n5742.n25 a_21023_n5742.t67 18.1045
+R294 a_21023_n5742.n40 a_21023_n5742.t66 18.1045
+R295 a_21023_n5742.t65 a_21023_n5742.n39 18.1045
+R296 a_21023_n5742.t64 a_21023_n5742.n38 18.1045
+R297 a_21023_n5742.t63 a_21023_n5742.n37 18.1045
+R298 a_21023_n5742.t62 a_21023_n5742.n36 18.1045
+R299 a_21023_n5742.t61 a_21023_n5742.n35 18.1045
+R300 a_21023_n5742.t60 a_21023_n5742.n34 18.1045
+R301 a_21023_n5742.t59 a_21023_n5742.n33 18.1045
+R302 a_21023_n5742.n32 a_21023_n5742.t48 10.9505
+R303 a_21023_n5742.t38 a_21023_n5742.n51 10.9505
+R304 a_21023_n5742.n6 a_21023_n5742.t9 10.9505
+R305 a_21023_n5742.n4 a_21023_n5742.t11 10.9505
+R306 a_21023_n5742.n5 a_21023_n5742.t12 10.9505
+R307 a_21023_n5742.n62 a_21023_n5742.t8 10.9505
+R308 a_21023_n5742.n59 a_21023_n5742.t8 10.9505
+R309 a_21023_n5742.n61 a_21023_n5742.t4 10.9505
+R310 a_21023_n5742.n60 a_21023_n5742.t4 10.9505
+R311 a_21023_n5742.n47 a_21023_n5742.n22 9.4905
+R312 a_21023_n5742.n46 a_21023_n5742.n21 9.4905
+R313 a_21023_n5742.n58 a_21023_n5742.n8 9.4905
+R314 a_21023_n5742.n57 a_21023_n5742.n10 9.4905
+R315 a_21023_n5742.n56 a_21023_n5742.n12 9.4905
+R316 a_21023_n5742.n55 a_21023_n5742.n14 9.4905
+R317 a_21023_n5742.n54 a_21023_n5742.n16 9.4905
+R318 a_21023_n5742.n53 a_21023_n5742.n18 9.4905
+R319 a_21023_n5742.n52 a_21023_n5742.n20 9.4905
+R320 a_21023_n5742.n33 a_21023_n5742.n31 9.4905
+R321 a_21023_n5742.n34 a_21023_n5742.n30 9.4905
+R322 a_21023_n5742.n35 a_21023_n5742.n29 9.4905
+R323 a_21023_n5742.n36 a_21023_n5742.n28 9.4905
+R324 a_21023_n5742.n37 a_21023_n5742.n27 9.4905
+R325 a_21023_n5742.n38 a_21023_n5742.n26 9.4905
+R326 a_21023_n5742.n39 a_21023_n5742.n7 9.4905
+R327 a_21023_n5742.n41 a_21023_n5742.n40 9.4905
+R328 a_21023_n5742.n25 a_21023_n5742.n23 9.4905
+R329 a_21023_n5742.n63 a_21023_n5742.n62 6.95906
+R330 a_21023_n5742.n52 a_21023_n5742.n19 4.7455
+R331 a_21023_n5742.n31 a_21023_n5742.n19 4.7455
+R332 a_21023_n5742.n53 a_21023_n5742.n17 4.7455
+R333 a_21023_n5742.n30 a_21023_n5742.n17 4.7455
+R334 a_21023_n5742.n54 a_21023_n5742.n15 4.7455
+R335 a_21023_n5742.n29 a_21023_n5742.n15 4.7455
+R336 a_21023_n5742.n55 a_21023_n5742.n13 4.7455
+R337 a_21023_n5742.n28 a_21023_n5742.n13 4.7455
+R338 a_21023_n5742.n56 a_21023_n5742.n11 4.7455
+R339 a_21023_n5742.n27 a_21023_n5742.n11 4.7455
+R340 a_21023_n5742.n57 a_21023_n5742.n9 4.7455
+R341 a_21023_n5742.n26 a_21023_n5742.n9 4.7455
+R342 a_21023_n5742.n46 a_21023_n5742.n45 4.7455
+R343 a_21023_n5742.n45 a_21023_n5742.n41 4.7455
+R344 a_21023_n5742.n48 a_21023_n5742.n47 4.7455
+R345 a_21023_n5742.n48 a_21023_n5742.n23 4.7455
+R346 a_21023_n5742.n49 a_21023_n5742.n3 1.84938
+R347 a_21023_n5742.t3 a_21023_n5742.t5 1.0925
+R348 a_21023_n5742.t16 a_21023_n5742.n0 0.717593
+R349 a_21023_n5742.n0 a_21023_n5742.t13 0.474184
+R350 a_21023_n5742.n0 a_21023_n5742.t10 0.472619
+R351 a_21023_n5742.n2 a_21023_n5742.n1 0.259094
+R352 a_21023_n5742.n2 a_21023_n5742.n0 0.711037
+R353 a_21023_n5742.t13 a_21023_n5742.t10 0.287922
+R354 a_21023_n5742.t13 a_21023_n5742.n2 1.08282
+R355 a_21023_n5742.t10 a_21023_n5742.n2 2.28683
+R356 a_21023_n5742.n3 a_21023_n5742.n48 2.57803
+R357 a_21023_n5742.n3 a_21023_n5742.n9 2.79931
+R358 a_21023_n5742.n42 a_21023_n5742.n3 1.03367
+R359 a_21023_n5742.n42 a_21023_n5742.n11 2.96389
+R360 a_21023_n5742.n3 a_21023_n5742.n11 2.96389
+R361 a_21023_n5742.n3 a_21023_n5742.n13 2.77403
+R362 a_21023_n5742.n43 a_21023_n5742.n3 0.763345
+R363 a_21023_n5742.n43 a_21023_n5742.n15 2.96389
+R364 a_21023_n5742.n3 a_21023_n5742.n15 2.96389
+R365 a_21023_n5742.n3 a_21023_n5742.n17 2.55838
+R366 a_21023_n5742.n3 a_21023_n5742.n19 2.46406
+R367 a_21023_n5742.n3 a_21023_n5742.t17 0.131793
+R368 a_21023_n5742.n3 a_21023_n5742.n44 1.35842
+R369 a_21023_n5742.t17 a_21023_n5742.n44 8.46757
+R370 a_21023_n5742.t16 a_21023_n5742.t13 0.444288
+R371 a_21023_n5742.t16 a_21023_n5742.n2 2.59448
+R372 a_21023_n5742.t9 a_21023_n5742.n4 46.7676
+R373 a_21023_n5742.t9 a_21023_n5742.n63 23.3841
+R374 a_21023_n5742.n4 a_21023_n5742.n63 29.7203
+R375 a_21023_n5742.t12 a_21023_n5742.n4 31.8351
+R376 a_21023_n5742.t14 a_21023_n5742.t15 29.6074
+R377 a_21023_n5742.t14 a_21023_n5742.n5 30.1073
+R378 a_21023_n5742.t15 a_21023_n5742.n5 79.967
+R379 a_21023_n5742.t11 a_21023_n5742.n5 35.8176
+R380 a_21023_n5742.t11 a_21023_n5742.n6 35.8176
+R381 a_21023_n5742.n5 a_21023_n5742.n6 45.523
+R382 a_21023_n5742.n32 a_21023_n5742.n51 63.3656
+R383 a_21023_n5742.n32 a_21023_n5742.n44 9.63848
+R384 a_21023_n5742.n51 a_21023_n5742.n44 9.63848
+R385 a_21023_n5742.n49 a_21023_n5742.n24 16.6451
+R386 a_21023_n5742.n49 a_21023_n5742.t57 32.7775
+R387 a_21023_n5742.n24 a_21023_n5742.t57 65.5545
+R388 a_21023_n5742.n40 a_21023_n5742.t76 36.7879
+R389 a_21023_n5742.n40 a_21023_n5742.t75 37.9746
+R390 a_21023_n5742.t76 a_21023_n5742.t75 72.4435
+R391 a_21023_n5742.n25 a_21023_n5742.t77 36.7879
+R392 a_21023_n5742.n25 a_21023_n5742.t76 37.9746
+R393 a_21023_n5742.t77 a_21023_n5742.t76 72.4435
+R394 a_21023_n5742.n39 a_21023_n5742.t75 36.7879
+R395 a_21023_n5742.n39 a_21023_n5742.t74 37.9746
+R396 a_21023_n5742.t75 a_21023_n5742.t74 72.4435
+R397 a_21023_n5742.n38 a_21023_n5742.t74 36.7879
+R398 a_21023_n5742.n38 a_21023_n5742.t73 37.9746
+R399 a_21023_n5742.t74 a_21023_n5742.t73 72.4435
+R400 a_21023_n5742.n37 a_21023_n5742.t73 36.7879
+R401 a_21023_n5742.n37 a_21023_n5742.t72 37.9746
+R402 a_21023_n5742.t73 a_21023_n5742.t72 72.4435
+R403 a_21023_n5742.n36 a_21023_n5742.t72 36.7879
+R404 a_21023_n5742.n36 a_21023_n5742.t71 37.9746
+R405 a_21023_n5742.t72 a_21023_n5742.t71 72.4435
+R406 a_21023_n5742.n35 a_21023_n5742.t71 36.7879
+R407 a_21023_n5742.n35 a_21023_n5742.t70 37.9746
+R408 a_21023_n5742.t71 a_21023_n5742.t70 72.4435
+R409 a_21023_n5742.n34 a_21023_n5742.t70 36.7879
+R410 a_21023_n5742.n34 a_21023_n5742.t69 37.9746
+R411 a_21023_n5742.t70 a_21023_n5742.t69 72.4435
+R412 a_21023_n5742.n33 a_21023_n5742.t69 36.7879
+R413 a_21023_n5742.n33 a_21023_n5742.t68 37.9746
+R414 a_21023_n5742.t69 a_21023_n5742.t68 72.4435
+R415 a_21023_n5742.t68 a_21023_n5742.n32 85.8345
+R416 a_21023_n5742.t68 a_21023_n5742.t58 63.5926
+R417 a_21023_n5742.n32 a_21023_n5742.t58 31.0824
+R418 a_21023_n5742.n3 a_21023_n5742.n45 2.86841
+R419 a_21023_n5742.n50 a_21023_n5742.t47 65.5545
+R420 a_21023_n5742.n50 a_21023_n5742.n49 16.6451
+R421 a_21023_n5742.t47 a_21023_n5742.n49 32.7775
+R422 a_21023_n5742.n22 a_21023_n5742.t27 36.7879
+R423 a_21023_n5742.n22 a_21023_n5742.t26 37.9746
+R424 a_21023_n5742.t27 a_21023_n5742.t26 72.4435
+R425 a_21023_n5742.n21 a_21023_n5742.t26 36.7879
+R426 a_21023_n5742.n21 a_21023_n5742.t25 37.9746
+R427 a_21023_n5742.t26 a_21023_n5742.t25 72.4435
+R428 a_21023_n5742.n8 a_21023_n5742.t25 36.7879
+R429 a_21023_n5742.n8 a_21023_n5742.t24 37.9746
+R430 a_21023_n5742.t25 a_21023_n5742.t24 72.4435
+R431 a_21023_n5742.n10 a_21023_n5742.t24 36.7879
+R432 a_21023_n5742.n10 a_21023_n5742.t23 37.9746
+R433 a_21023_n5742.t24 a_21023_n5742.t23 72.4435
+R434 a_21023_n5742.n12 a_21023_n5742.t23 36.7879
+R435 a_21023_n5742.n12 a_21023_n5742.t22 37.9746
+R436 a_21023_n5742.t23 a_21023_n5742.t22 72.4435
+R437 a_21023_n5742.n14 a_21023_n5742.t22 36.7879
+R438 a_21023_n5742.n14 a_21023_n5742.t21 37.9746
+R439 a_21023_n5742.t22 a_21023_n5742.t21 72.4435
+R440 a_21023_n5742.n16 a_21023_n5742.t21 36.7879
+R441 a_21023_n5742.n16 a_21023_n5742.t20 37.9746
+R442 a_21023_n5742.t21 a_21023_n5742.t20 72.4435
+R443 a_21023_n5742.n18 a_21023_n5742.t20 36.7879
+R444 a_21023_n5742.n18 a_21023_n5742.t19 37.9746
+R445 a_21023_n5742.t20 a_21023_n5742.t19 72.4435
+R446 a_21023_n5742.n20 a_21023_n5742.t19 36.7879
+R447 a_21023_n5742.n20 a_21023_n5742.t18 37.9746
+R448 a_21023_n5742.t19 a_21023_n5742.t18 72.4435
+R449 a_21023_n5742.t28 a_21023_n5742.n51 31.0824
+R450 a_21023_n5742.t28 a_21023_n5742.t18 63.5926
+R451 a_21023_n5742.n51 a_21023_n5742.t18 85.8345
+R452 a_21023_n5742.n7 a_21023_n5742.n58 24.655
+R453 a_21023_n5742.n6 a_21023_n5742.n59 134.971
+R454 a_21023_n5742.n6 a_21023_n5742.n0 7.75906
+R455 a_21023_n5742.n59 a_21023_n5742.n0 7.75906
+R456 a_21023_n5742.t6 a_21023_n5742.n59 35.8176
+R457 a_21023_n5742.t6 a_21023_n5742.n60 35.8176
+R458 a_21023_n5742.n59 a_21023_n5742.n60 45.523
+R459 a_21023_n5742.t2 a_21023_n5742.n60 30.1073
+R460 a_21023_n5742.t2 a_21023_n5742.t0 31.4593
+R461 a_21023_n5742.n60 a_21023_n5742.t0 79.967
+R462 a_21023_n5742.t2 a_21023_n5742.n61 30.1073
+R463 a_21023_n5742.n61 a_21023_n5742.t0 79.967
+R464 a_21023_n5742.t6 a_21023_n5742.n62 35.8176
+R465 a_21023_n5742.t6 a_21023_n5742.n61 35.8176
+R466 a_21023_n5742.n62 a_21023_n5742.n61 45.523
+R467 a_21023_n5742.n4 a_21023_n5742.t14 87.5291
+R468 a_21023_n5742.n4 a_21023_n5742.t15 232.484
+R469 a_21023_n5742.t12 a_21023_n5742.t14 68.868
+R470 a_21023_n5742.t12 a_21023_n5742.t15 182.918
+R471 a_21023_n5742.n45 a_21023_n5742.n48 315.005
+R472 a_21023_n5742.n45 a_21023_n5742.n1 3.13465
+R473 a_21023_n5742.n48 a_21023_n5742.n1 3.92538
+R474 a_21023_n5742.n3 a_21023_n5742.n1 0.553926
+R475 a_21023_n5742.n9 a_21023_n5742.n1 5.67355
+R476 a_21023_n5742.n9 a_21023_n5742.n42 7.77011
+R477 a_21023_n5742.n1 a_21023_n5742.n42 0.557142
+R478 a_21023_n5742.n13 a_21023_n5742.n42 6.67494
+R479 a_21023_n5742.n13 a_21023_n5742.n43 6.67494
+R480 a_21023_n5742.n42 a_21023_n5742.n43 0.655399
+R481 a_21023_n5742.n17 a_21023_n5742.n43 4.75228
+R482 a_21023_n5742.n58 a_21023_n5742.n1 15.5608
+R483 a_21023_n5742.n58 a_21023_n5742.n3 15.3001
+R484 a_21023_n5742.n7 a_21023_n5742.n1 15.5608
+R485 a_21023_n5742.n7 a_21023_n5742.n3 15.3001
+R486 a_21023_n5742.t5 a_21023_n5742.t1 9.11839
+R487 a_21023_n5742.n43 a_21023_n5742.n19 7.32443
+R488 a_21023_n5742.n43 a_21023_n5742.n44 2.48707
+R489 a_21023_n5742.n17 a_21023_n5742.n19 74.6427
+R490 a_21023_n5742.n17 a_21023_n5742.n44 25.3426
+R491 a_21023_n5742.n19 a_21023_n5742.n44 11.2522
+R492 a_21023_n5742.t7 a_21023_n5742.t1 0.510641
+R493 a_21023_n5742.t5 a_21023_n5742.n0 23.1503
+R494 a_21023_n5742.t5 a_21023_n5742.t7 3.89281
+R495 a_21023_n5742.t1 a_21023_n5742.n0 4.34633
+R496 a_21023_n5742.n0 a_21023_n5742.t7 1.58447
+R497 a_21023_n5742.t7 a_21023_n5742.n2 2.16899
+R498 a_21023_n5742.t5 a_21023_n5742.n2 49.3941
+R499 a_21023_n5742.t1 a_21023_n5742.n2 2.78412
+R500 a_21023_n5742.t1 a_21023_n5742.t10 15.3211
+R501 a_21023_n5742.t7 a_21023_n5742.t10 0.53345
+R502 a_21023_n5742.t1 a_21023_n5742.n63 62.8748
+R503 a_21023_n5742.t7 a_21023_n5742.n63 1.02859
+R504 a_21023_n5742.t10 a_21023_n5742.n63 1.0381
+R505 a_21023_n5742.n2 a_21023_n5742.n63 26.7141
+R506 VSS.n11 VSS.n1 155.12
+R507 VSS.n10 VSS.n1 152.601
+R508 VSS.t72 VSS.n7 101.204
+R509 VSS.t73 VSS.t72 82.803
+R510 VSS.t75 VSS.t73 82.803
+R511 VSS.t76 VSS.t75 82.803
+R512 VSS.t77 VSS.t76 82.803
+R513 VSS.t78 VSS.t77 82.803
+R514 VSS.t80 VSS.t78 82.803
+R515 VSS.t81 VSS.t80 82.803
+R516 VSS.t82 VSS.t83 82.803
+R517 VSS.t83 VSS.t85 82.803
+R518 VSS.t85 VSS.t86 82.803
+R519 VSS.t86 VSS.t87 82.803
+R520 VSS.t87 VSS.t88 82.803
+R521 VSS.t22 VSS.t11 76.9147
+R522 VSS.t32 VSS.t22 76.9147
+R523 VSS.t52 VSS.t42 76.9147
+R524 VSS.t62 VSS.t52 76.9147
+R525 VSS.t88 VSS.n6 52.9021
+R526 VSS.t90 VSS.t89 41.2995
+R527 VSS.n8 VSS.t32 38.4576
+R528 VSS.t42 VSS.n8 38.4576
+R529 VSS.t89 VSS.n6 14.914
+R530 VSS.n20 VSS.n19 2.44816
+R531 VSS.t104 VSS.t97 1.37863
+R532 VSS.t94 VSS.t93 1.37863
+R533 VSS.t149 VSS.t150 1.26377
+R534 VSS.t150 VSS.t152 1.26377
+R535 VSS.t97 VSS.t96 1.26377
+R536 VSS.t96 VSS.t94 1.26377
+R537 VSS.t125 VSS.t126 1.26377
+R538 VSS.t126 VSS.t128 1.26377
+R539 VSS.t111 VSS.t113 1.26377
+R540 VSS.t113 VSS.t114 1.26377
+R541 VSS.t100 VSS.t101 1.26377
+R542 VSS.t101 VSS.t103 1.26377
+R543 VSS.t140 VSS.t138 1.26377
+R544 VSS.t138 VSS.t137 1.26377
+R545 VSS.t79 VSS.t84 1.1993
+R546 VSS.t226 VSS.t148 1.1783
+R547 VSS.t79 VSS.t74 1.1345
+R548 VSS.t148 VSS.t149 1.05527
+R549 VSS.t152 VSS.t153 1.05527
+R550 VSS.t124 VSS.t125 1.05527
+R551 VSS.t117 VSS.t111 1.05527
+R552 VSS.t93 VSS.t100 1.05527
+R553 VSS.t104 VSS.t103 1.05527
+R554 VSS.t122 VSS.t114 1.05527
+R555 VSS.t129 VSS.t128 1.05527
+R556 VSS.t146 VSS.t140 1.05527
+R557 VSS.t137 VSS.t136 1.05527
+R558 VSS.t153 VSS.t162 1.04326
+R559 VSS.t91 VSS.n1 1.0405
+R560 VSS.t84 VSS.t91 0.664712
+R561 VSS VSS.t12 0.54326
+R562 VSS VSS.t74 0.4847
+R563 VSS.t7 VSS.t9 0.414989
+R564 VSS.t3 VSS.t5 0.323809
+R565 VSS.t153 VSS.t146 0.322668
+R566 VSS.t148 VSS.t136 0.322668
+R567 VSS.t1 VSS.t3 0.308389
+R568 VSS.t122 VSS.t104 0.32227
+R569 VSS.t146 VSS.t129 0.32227
+R570 VSS.t93 VSS.t117 0.32227
+R571 VSS.t124 VSS.t136 0.32227
+R572 VSS.t129 VSS.t122 0.321872
+R573 VSS.t117 VSS.t124 0.321872
+R574 VSS.t91 VSS 0.320375
+R575 low_side_Vbias VSS.t1 0.23968
+R576 VSS.t7 VSS.t5 0.232614
+R577 VSS VSS.t226 0.217519
+R578 VSS.n11 VSS 0.130441
+R579 VSS.n10 VSS.t79 0.1305
+R580 VSS.t161 VSS.t162 19.8082
+R581 VSS.t161 VSS.t226 2.58777
+R582 VSS.t162 VSS.t226 0.177504
+R583 VSS.n6 VSS.n20 3893.77
+R584 VSS.n6 VSS.n7 17676.7
+R585 VSS.n20 VSS.n7 105.608
+R586 VSS.t116 VSS.n2 22.2688
+R587 VSS.t110 VSS.n3 23.1798
+R588 VSS.t105 VSS.n4 23.8973
+R589 VSS.n9 VSS.t90 76633.5
+R590 VSS.n9 VSS.n1 1578.93
+R591 VSS.t90 VSS.n1 51.551
+R592 VSS.t11 VSS.n9 79.5514
+R593 VSS.t81 VSS.n10 27.9889
+R594 VSS.t99 VSS.n14 19.6934
+R595 VSS.n5 VSS.n14 3.7261
+R596 VSS.n15 VSS.n4 4.21353
+R597 VSS.n16 VSS.n3 3.74973
+R598 VSS.n17 VSS.n2 3.60521
+R599 VSS VSS.n20 0.407141
+R600 VSS VSS.n19 0.745345
+R601 VSS VSS.n17 1.02815
+R602 VSS.n7 VSS.n10 292.637
+R603 VSS.n7 VSS 2.62481
+R604 VSS.n10 VSS 292.437
+R605 VSS.n10 VSS.n11 14.1693
+R606 VSS.t123 VSS.n18 131.386
+R607 VSS.n10 VSS.t82 4512.73
+R608 VSS.t81 VSS.n11 3008.49
+R609 VSS.t82 VSS.n11 41.9182
+R610 VSS.n18 VSS 4.73899
+R611 VSS.t123 VSS 32.6748
+R612 VSS.t130 VSS 14.6276
+R613 VSS.t135 VSS 14.1437
+R614 VSS.t141 VSS 13.8573
+R615 VSS.t147 VSS 13.3194
+R616 VSS.t159 VSS 7.93061
+R617 VSS.t3 low_side_Vbias 3.38753
+R618 VSS.t154 VSS 14.876
+R619 VSS.t105 VSS.n15 36.169
+R620 VSS.n4 VSS.n16 10.6428
+R621 VSS.n15 VSS.n16 0.127235
+R622 VSS.t110 VSS.n16 39.2741
+R623 VSS.n9 VSS.t12 2.55428
+R624 VSS.n9 VSS.n8 1.65732
+R625 VSS.t12 VSS.n8 1.48096
+R626 VSS.t123 VSS.n2 644.21
+R627 VSS.t123 VSS.n17 33.6434
+R628 VSS.n2 VSS.n16 17.6202
+R629 VSS.n2 VSS.n3 309.313
+R630 VSS.n16 VSS.t116 99.5069
+R631 VSS.t116 VSS.n3 698.491
+R632 VSS.n3 VSS.n15 184.987
+R633 VSS.n3 VSS.n4 383.757
+R634 VSS.n15 VSS.t110 357.389
+R635 VSS.t110 VSS.n4 698.071
+R636 VSS.t92 VSS.n0 32.6871
+R637 VSS.t11 VSS.t0 143409
+R638 VSS.t0 VSS.t12 0.925294
+R639 VSS.n8 VSS.t62 195.287
+R640 VSS.t12 VSS.t62 328.865
+R641 VSS.n9 VSS.t62 460.497
+R642 VSS.n15 VSS.t99 91.2059
+R643 VSS.n4 VSS.t99 3584.03
+R644 VSS.t105 VSS.t99 5886.26
+R645 VSS.n3 VSS.t105 10838.6
+R646 VSS.n16 VSS.t105 725.73
+R647 VSS.t110 VSS.t105 18141.5
+R648 VSS.t110 VSS.n17 1034.53
+R649 VSS.t116 VSS.n17 57.2222
+R650 VSS.n16 VSS.n17 0.192554
+R651 VSS.n3 VSS.n17 16.1321
+R652 VSS.n15 VSS.n5 0.159091
+R653 VSS.n15 VSS.n14 14.1373
+R654 VSS.t105 VSS.n5 344.305
+R655 VSS.t105 VSS.n14 2443.68
+R656 VSS.n4 VSS.n5 194.206
+R657 VSS.n4 VSS.n14 1445.31
+R658 VSS.n5 VSS.t99 69.4531
+R659 VSS.n12 VSS.t154 25.7578
+R660 VSS.t5 VSS.t0 2.83147
+R661 VSS.t92 VSS.n5 24.5389
+R662 VSS.n5 VSS.n0 0.199472
+R663 VSS.n2 VSS.n18 4041.3
+R664 VSS.n18 VSS.n17 169.407
+R665 VSS VSS.n0 226.165
+R666 VSS.n19 VSS.n0 155.889
+R667 VSS.n0 VSS.n18 6.79183
+R668 VSS.n19 VSS.n18 4.67091
+R669 VSS.n19 VSS.t159 598.138
+R670 VSS.n20 VSS.t159 40.8594
+R671 VSS.n8 VSS.t0 171.459
+R672 VSS.t62 VSS.t0 4184.9
+R673 VSS.t0 low_side_Vbias 5.41108
+R674 VSS.t0 VSS.t1 45.8293
+R675 VSS.t0 VSS.t3 28.1532
+R676 low_side_Vbias VSS.t5 2.78788
+R677 VSS.t1 VSS.t5 34.75
+R678 VSS.n13 VSS.n5 1.5236
+R679 VSS.t0 VSS.t7 4.66404
+R680 low_side_Vbias VSS.t7 1.8778
+R681 VSS.t3 VSS.t7 2.53519
+R682 VSS.t1 VSS.t7 5.29504
+R683 VSS.t99 VSS.n13 640.395
+R684 VSS.n14 VSS.n13 74.3973
+R685 VSS.n12 VSS 3.70765
+R686 VSS.n0 VSS.n6 35212.6
+R687 VSS.n12 VSS.t159 16.1237
+R688 VSS.t159 VSS.t154 392.76
+R689 VSS.n12 VSS.n20 6.60165
+R690 VSS.t154 VSS.n20 185.411
+R691 VSS.n19 VSS.n12 125.419
+R692 VSS.n13 VSS.n12 6.93283
+R693 VSS.n13 VSS.n0 23.1513
+R694 VSS.n13 VSS.n6 23324.1
+R695 VSS.n0 VSS.n12 44.0401
+R696 VSS.n6 VSS.n12 42498.3
+R697 VSS.n13 VSS.t92 2208.42
+R698 VSS.n0 VSS.n14 326.757
+R699 VSS.n14 VSS.t92 1314.31
+R700 VSS.n5 VSS.n18 565.22
+R701 VSS.n5 VSS.n19 13054.9
+R702 VSS.n5 VSS 22066.6
+R703 VSS.n2 VSS.t130 196770
+R704 VSS.t130 VSS.n18 1024.65
+R705 VDD.t136 VDD.t134 204.762
+R706 VDD.t138 VDD.t136 204.762
+R707 VDD.t139 VDD.t138 204.762
+R708 VDD.t141 VDD.t139 204.762
+R709 VDD.t142 VDD.t141 204.762
+R710 VDD.t144 VDD.t142 204.762
+R711 VDD.t145 VDD.t147 204.762
+R712 VDD.t147 VDD.t148 204.762
+R713 VDD.t148 VDD.t150 204.762
+R714 VDD.t150 VDD.t151 204.762
+R715 VDD.t151 VDD.t153 204.762
+R716 VDD.t153 VDD.t154 204.762
+R717 VDD.t154 VDD.t156 204.762
+R718 VDD.t135 VDD.t144 159.524
+R719 VDD.t65 VDD.t61 135.571
+R720 VDD.t68 VDD.t65 135.571
+R721 VDD.t71 VDD.t68 135.571
+R722 VDD.t74 VDD.t71 135.571
+R723 VDD.t77 VDD.t74 135.571
+R724 VDD.t80 VDD.t83 135.571
+R725 VDD.t83 VDD.t86 135.571
+R726 VDD.t86 VDD.t89 135.571
+R727 VDD.t89 VDD.t92 135.571
+R728 VDD.t92 VDD.t95 135.571
+R729 VDD VDD.t80 67.7857
+R730 VDD.t0 VDD.t11 30.2462
+R731 VDD.t11 VDD.t21 30.2462
+R732 VDD.t31 VDD.t41 30.2462
+R733 VDD.t41 VDD.t51 30.2462
+R734 VDD.t155 VDD.n2 9.0005
+R735 VDD.n0 VDD.t145 2.38145
+R736 VDD.t137 VDD.t135 1.21594
+R737 VDD.t62 VDD.t64 1.26377
+R738 VDD.t90 VDD 1.26377
+R739 VDD.t85 VDD 1.26377
+R740 VDD.t78 VDD 1.26377
+R741 VDD.t66 VDD 1.26377
+R742 VDD.t64 VDD.t90 1.05527
+R743 VDD.t64 VDD.t85 1.05527
+R744 VDD.t64 VDD.t78 1.05527
+R745 VDD.t64 VDD.t73 0.388945
+R746 VDD.t64 VDD.t66 1.05527
+R747 VDD VDD.t62 1.01108
+R748 VDD.t137 VDD.t140 0.3101
+R749 VDD.t143 VDD.t140 0.3101
+R750 VDD.t146 VDD.t149 0.3101
+R751 VDD.t152 VDD.t149 0.309983
+R752 VDD.t152 VDD.t155 0.3101
+R753 VDD VDD.t135 1.10918
+R754 VDD.t1 VDD.n1 0.628175
+R755 VDD.t1 VDD 2.93054
+R756 VDD.n1 VDD 5.01803
+R757 VDD.n0 VDD.t135 1.55202
+R758 VDD.n0 VDD.t140 26.4955
+R759 VDD.t135 VDD.t140 14.4792
+R760 VDD.n0 VDD.t134 19926
+R761 VDD.t134 VDD.t135 295.519
+R762 VDD VDD.t64 1.12733
+R763 VDD.n0 VDD.t149 13.8862
+R764 VDD.t146 VDD.t143 0.311134
+R765 VDD.t146 VDD.n0 9.002
+R766 VDD.t143 VDD.n0 9.002
+R767 VDD.n2 VDD.t135 0.894148
+R768 VDD VDD.t77 560.817
+R769 VDD.t135 VDD.t156 437.18
+R770 VDD.n2 VDD.n0 0.969472
+R771 VDD.n2 VDD.t156 858.867
+R772 VDD.n0 VDD.t156 22428.7
+R773 VDD.t149 VDD.n2 28.2495
+R774 VDD.n0 VDD.t152 28.2495
+R775 VDD.n2 VDD.t152 13.8862
+R776 VDD.t64 VDD.t61 160.737
+R777 VDD VDD.t61 437.053
+R778 VDD VDD.t95 168.22
+R779 VDD.t77 VDD.t64 65.6188
+R780 VDD.t95 VDD.t64 375.063
+R781 VDD.n1 VDD.t0 46.7812
+R782 VDD.t21 VDD.t31 477.233
+R783 VDD.t31 VDD.n1 16.8195
+R784 VDD.t21 VDD.t0 789.398
+R785 VDD.t21 VDD.n1 12.4847
+R786 VDD.t21 VDD.t51 777.096
+R787 VDD.t31 VDD.t51 5507.37
+R788 VDD.t0 VDD.t51 5959.46
+R789 VDD.n1 VDD.t51 47.8524
+C0 a_21023_n5742.t17 a_21164_90# 1.36586f
+C1 a_21023_n5742.t17 buffer_body_0.nbat 0.19715f
+C2 a_21023_n5742.t17 m4_21137_n702# 0.03695f
+C3 a_21023_n5742.t17 vout 20.0151f
+C4 a_21023_n5742.t17 VDD 0.01282f
+C5 a_21023_n5742.t17 pbat 3.97069f
+C6 a_21164_90# buffer_body_0.nbat 3.81184f
+C7 a_21164_90# high_side_Vbias 13.5403f
+C8 a_21164_90# vout 15.4309f
+C9 a_21164_90# VDD 21.207f
+C10 a_21164_90# pbat 0.19265f
+C11 buffer_body_0.body_low buffer_body_0.nbat 15.113f
+C12 buffer_body_0.body_low vout 10.0063f
+C13 buffer_body_0.body_low vin 4.03368f
+C14 buffer_body_0.body_low pbat 0.01153f
+C15 buffer_body_0.body_low vswitch_d 0.17081f
+C16 buffer_body_0.body_low low_side_vov 27.829f
+C17 buffer_body_0.nbat vout 6.36036f
+C18 buffer_body_0.nbat vin 0.73065f
+C19 buffer_body_0.nbat VDD 0.72249f
+C20 buffer_body_0.nbat pbat 4.64051f
+C21 buffer_body_0.nbat vswitch_d 0.02608f
+C22 buffer_body_0.nbat low_side_vov 33.4258f
+C23 m4_21137_n702# vout 0.22042f
+C24 m4_21137_n702# VDD 0.06753f
+C25 high_side_Vbias vout 0.47867f
+C26 vout vin 0.66716f
+C27 vout VDD 45.388f
+C28 vout pbat 3.94601f
+C29 vout vswitch_d 7.97783f
+C30 vin VDD 0.0272f
+C31 vin high_side_vov 0.01763f
+C32 vin pbat 0.50042f
+C33 vin vswitch_d 3.09691f
+C34 vin low_side_vov 0.03916f
+C35 VDD high_side_vov 42.2342f
+C36 VDD pbat 17.6772f
+C37 VDD vswitch_d 2.64975f
+C38 high_side_vov pbat 13.9214f
+C39 high_side_vov vswitch_d 15.9245f
+C40 pbat vswitch_d 8.1839f
+C41 low_side_vov VSS 67.2822f
+C42 vswitch_d VSS 5.38345f
+C43 pbat VSS 7.15117f
+C44 high_side_vov VSS 1.58219f
+C45 VDD VSS 29.7601f
+C46 vin VSS 5.91054f
+C47 vout VSS 15.0432f
+C48 high_side_Vbias VSS 8.74646f
+C49 m4_21137_n702# VSS 0.18988f ; **FLOATING
+C50 buffer_body_0.nbat VSS 24.6482f
+C51 buffer_body_0.body_low VSS 13.0608f
+C52 a_21164_90# VSS 15.1299f
+C53 VDD.t135 VSS 10.5143f
+C54 VDD.t64 VSS 5.55027f
+C55 VDD.n0 VSS 0.41135f
+C56 VDD.n1 VSS 11.2091f
+C57 VDD.t62 VSS 0.29511f
+C58 VDD.t1 VSS 10.8396f
+C59 VDD.t51 VSS 1.37311f
+C60 VDD.t41 VSS 1.05186f
+C61 VDD.t31 VSS 0.86268f
+C62 VDD.t21 VSS 1.04505f
+C63 VDD.t11 VSS 1.05186f
+C64 VDD.t0 VSS 1.34427f
+C65 VDD.t156 VSS 0.21743f
+C66 VDD.t154 VSS 0.17955f
+C67 VDD.t153 VSS 0.17955f
+C68 VDD.t151 VSS 0.17955f
+C69 VDD.t150 VSS 0.17955f
+C70 VDD.t148 VSS 0.17955f
+C71 VDD.t147 VSS 0.17955f
+C72 VDD.t145 VSS 0.09082f
+C73 VDD.t140 VSS 0.20067f
+C74 VDD.t149 VSS 0.19955f
+C75 VDD.n2 VSS 0.44173f
+C76 VDD.t155 VSS 0.26982f
+C77 VDD.t152 VSS 0.19955f
+C78 VDD.t146 VSS 0.19798f
+C79 VDD.t143 VSS 0.19798f
+C80 VDD.t137 VSS 0.39106f
+C81 VDD.t134 VSS 0.2195f
+C82 VDD.t136 VSS 0.17955f
+C83 VDD.t138 VSS 0.17955f
+C84 VDD.t139 VSS 0.17955f
+C85 VDD.t141 VSS 0.17955f
+C86 VDD.t142 VSS 0.17955f
+C87 VDD.t144 VSS 0.15972f
+C88 VDD.t66 VSS 0.31721f
+C89 VDD.t73 VSS 0.31721f
+C90 VDD.t78 VSS 0.31721f
+C91 VDD.t85 VSS 0.31721f
+C92 VDD.t90 VSS 0.31721f
+C93 VDD.t95 VSS 1.39676f
+C94 VDD.t92 VSS 1.49617f
+C95 VDD.t89 VSS 1.49617f
+C96 VDD.t86 VSS 1.49617f
+C97 VDD.t83 VSS 1.49617f
+C98 VDD.t80 VSS 1.12212f
+C99 VDD.t61 VSS 1.40865f
+C100 VDD.t65 VSS 1.49617f
+C101 VDD.t68 VSS 1.49617f
+C102 VDD.t71 VSS 1.49617f
+C103 VDD.t74 VSS 1.49617f
+C104 VDD.t77 VSS 1.08017f
+C105 a_21023_n5742.t13 VSS 0.03768f
+C106 a_21023_n5742.t10 VSS 0.05454f
+C107 a_21023_n5742.n0 VSS 0.20523f
+C108 a_21023_n5742.n1 VSS 0.51119f
+C109 a_21023_n5742.n2 VSS 0.98948f
+C110 a_21023_n5742.t1 VSS 0.13315f
+C111 a_21023_n5742.n3 VSS 2.14424f
+C112 a_21023_n5742.t17 VSS 48.751f
+C113 a_21023_n5742.t16 VSS 0.02965f
+C114 a_21023_n5742.t7 VSS 0.16459f
+C115 a_21023_n5742.t6 VSS 0.02133f
+C116 a_21023_n5742.t2 VSS 0.03005f
+C117 a_21023_n5742.t9 VSS 0.01254f
+C118 a_21023_n5742.t11 VSS 0.0148f
+C119 a_21023_n5742.t12 VSS 0.01936f
+C120 a_21023_n5742.t14 VSS 0.03408f
+C121 a_21023_n5742.n4 VSS 0.02888f
+C122 a_21023_n5742.t15 VSS 0.03304f
+C123 a_21023_n5742.n5 VSS 0.0305f
+C124 a_21023_n5742.n6 VSS 0.01972f
+C125 a_21023_n5742.n7 VSS 0.02333f
+C126 a_21023_n5742.n8 VSS 0.02646f
+C127 a_21023_n5742.t45 VSS 0.0139f
+C128 a_21023_n5742.n9 VSS 0.03387f
+C129 a_21023_n5742.t34 VSS 0.0139f
+C130 a_21023_n5742.n10 VSS 0.02646f
+C131 a_21023_n5742.n11 VSS 0.03091f
+C132 a_21023_n5742.t33 VSS 0.0139f
+C133 a_21023_n5742.n12 VSS 0.02646f
+C134 a_21023_n5742.n13 VSS 0.03461f
+C135 a_21023_n5742.t32 VSS 0.0139f
+C136 a_21023_n5742.n14 VSS 0.02646f
+C137 a_21023_n5742.n15 VSS 0.03091f
+C138 a_21023_n5742.t31 VSS 0.0139f
+C139 a_21023_n5742.n16 VSS 0.02646f
+C140 a_21023_n5742.n17 VSS 0.04073f
+C141 a_21023_n5742.t30 VSS 0.0139f
+C142 a_21023_n5742.n18 VSS 0.02646f
+C143 a_21023_n5742.n19 VSS 0.04469f
+C144 a_21023_n5742.t29 VSS 0.0139f
+C145 a_21023_n5742.n20 VSS 0.02646f
+C146 a_21023_n5742.t28 VSS 0.02202f
+C147 a_21023_n5742.t35 VSS 0.0139f
+C148 a_21023_n5742.n21 VSS 0.02646f
+C149 a_21023_n5742.t36 VSS 0.0139f
+C150 a_21023_n5742.n22 VSS 0.02646f
+C151 a_21023_n5742.t47 VSS 0.01574f
+C152 a_21023_n5742.t57 VSS 0.01574f
+C153 a_21023_n5742.n23 VSS 0.01734f
+C154 a_21023_n5742.t76 VSS 0.02213f
+C155 a_21023_n5742.t77 VSS 0.02197f
+C156 a_21023_n5742.n24 VSS 0.02515f
+C157 a_21023_n5742.t67 VSS 0.0139f
+C158 a_21023_n5742.n25 VSS 0.02646f
+C159 a_21023_n5742.t66 VSS 0.0139f
+C160 a_21023_n5742.t75 VSS 0.02213f
+C161 a_21023_n5742.t54 VSS 0.0139f
+C162 a_21023_n5742.n26 VSS 0.01734f
+C163 a_21023_n5742.t74 VSS 0.02213f
+C164 a_21023_n5742.t53 VSS 0.0139f
+C165 a_21023_n5742.n27 VSS 0.01734f
+C166 a_21023_n5742.t73 VSS 0.02213f
+C167 a_21023_n5742.t52 VSS 0.0139f
+C168 a_21023_n5742.n28 VSS 0.01734f
+C169 a_21023_n5742.t72 VSS 0.02213f
+C170 a_21023_n5742.t51 VSS 0.0139f
+C171 a_21023_n5742.n29 VSS 0.01734f
+C172 a_21023_n5742.t71 VSS 0.02213f
+C173 a_21023_n5742.t50 VSS 0.0139f
+C174 a_21023_n5742.n30 VSS 0.01734f
+C175 a_21023_n5742.t70 VSS 0.02213f
+C176 a_21023_n5742.t49 VSS 0.0139f
+C177 a_21023_n5742.n31 VSS 0.01734f
+C178 a_21023_n5742.t69 VSS 0.02213f
+C179 a_21023_n5742.t68 VSS 0.02679f
+C180 a_21023_n5742.t48 VSS 0.0112f
+C181 a_21023_n5742.n32 VSS 0.02429f
+C182 a_21023_n5742.t58 VSS 0.02202f
+C183 a_21023_n5742.n33 VSS 0.02646f
+C184 a_21023_n5742.t59 VSS 0.0139f
+C185 a_21023_n5742.n34 VSS 0.02646f
+C186 a_21023_n5742.t60 VSS 0.0139f
+C187 a_21023_n5742.n35 VSS 0.02646f
+C188 a_21023_n5742.t61 VSS 0.0139f
+C189 a_21023_n5742.n36 VSS 0.02646f
+C190 a_21023_n5742.t62 VSS 0.0139f
+C191 a_21023_n5742.n37 VSS 0.02646f
+C192 a_21023_n5742.t63 VSS 0.0139f
+C193 a_21023_n5742.n38 VSS 0.02646f
+C194 a_21023_n5742.t64 VSS 0.0139f
+C195 a_21023_n5742.n39 VSS 0.02646f
+C196 a_21023_n5742.t65 VSS 0.0139f
+C197 a_21023_n5742.n40 VSS 0.02646f
+C198 a_21023_n5742.t56 VSS 0.0139f
+C199 a_21023_n5742.t55 VSS 0.0139f
+C200 a_21023_n5742.n41 VSS 0.01734f
+C201 a_21023_n5742.n42 VSS 0.15298f
+C202 a_21023_n5742.n43 VSS 0.2229f
+C203 a_21023_n5742.n44 VSS 0.16005f
+C204 a_21023_n5742.n45 VSS 0.03231f
+C205 a_21023_n5742.n46 VSS 0.01734f
+C206 a_21023_n5742.t46 VSS 0.0139f
+C207 a_21023_n5742.n47 VSS 0.01734f
+C208 a_21023_n5742.n48 VSS 0.03726f
+C209 a_21023_n5742.n49 VSS 0.05938f
+C210 a_21023_n5742.t37 VSS 0.0139f
+C211 a_21023_n5742.n50 VSS 0.02515f
+C212 a_21023_n5742.t27 VSS 0.02197f
+C213 a_21023_n5742.t26 VSS 0.02213f
+C214 a_21023_n5742.t25 VSS 0.02213f
+C215 a_21023_n5742.t24 VSS 0.02213f
+C216 a_21023_n5742.t23 VSS 0.02213f
+C217 a_21023_n5742.t22 VSS 0.02213f
+C218 a_21023_n5742.t21 VSS 0.02213f
+C219 a_21023_n5742.t20 VSS 0.02213f
+C220 a_21023_n5742.t19 VSS 0.02213f
+C221 a_21023_n5742.t18 VSS 0.02679f
+C222 a_21023_n5742.n51 VSS 0.02429f
+C223 a_21023_n5742.t38 VSS 0.0112f
+C224 a_21023_n5742.n52 VSS 0.01734f
+C225 a_21023_n5742.t39 VSS 0.0139f
+C226 a_21023_n5742.n53 VSS 0.01734f
+C227 a_21023_n5742.t40 VSS 0.0139f
+C228 a_21023_n5742.n54 VSS 0.01734f
+C229 a_21023_n5742.t41 VSS 0.0139f
+C230 a_21023_n5742.n55 VSS 0.01734f
+C231 a_21023_n5742.t42 VSS 0.0139f
+C232 a_21023_n5742.n56 VSS 0.01734f
+C233 a_21023_n5742.t43 VSS 0.0139f
+C234 a_21023_n5742.n57 VSS 0.01734f
+C235 a_21023_n5742.t44 VSS 0.0139f
+C236 a_21023_n5742.n58 VSS 0.02333f
+C237 a_21023_n5742.n59 VSS 0.01972f
+C238 a_21023_n5742.n60 VSS 0.0305f
+C239 a_21023_n5742.t0 VSS 0.03152f
+C240 a_21023_n5742.n61 VSS 0.0305f
+C241 a_21023_n5742.n62 VSS 0.01947f
+C242 a_21023_n5742.n63 VSS 0.01875f
+C243 a_21023_n5742.t5 VSS 0.02158f
+C244 vin.t20 VSS 0.28556f
+C245 vin.t18 VSS 0.25148f
+C246 vin.t15 VSS 0.25148f
+C247 vin.t13 VSS 0.25148f
+C248 vin.t11 VSS 0.25148f
+C249 vin.t9 VSS 0.25148f
+C250 vin.t6 VSS 0.25148f
+C251 vin.t4 VSS 0.25148f
+C252 vin.t2 VSS 0.28409f
+C253 vin.t0 VSS 0.23876f
+C254 vin.t1 VSS 0.17884f
+C255 vin.t3 VSS 0.17884f
+C256 vin.t5 VSS 0.17884f
+C257 vin.t7 VSS 0.17884f
+C258 vin.t8 VSS 0.17884f
+C259 vin.t10 VSS 0.17884f
+C260 vin.t12 VSS 0.17884f
+C261 vin.t14 VSS 0.17884f
+C262 vin.t16 VSS 0.17884f
+C263 vin.t17 VSS 0.17884f
+C264 vin.t19 VSS 0.17884f
+C265 vin.t21 VSS 0.17884f
+C266 vin.t22 VSS 0.22884f
+C267 vout.t75 VSS 8.43774f
+C268 vout.t89 VSS 2.11868f
+C269 vout.t64 VSS 0.23879f
+C270 vout.t55 VSS 0.2292f
+C271 vout.t38 VSS 0.4757f
+C272 vout.t71 VSS 0.47365f
+C273 vout.t94 VSS 4.2966f
+C274 vout.t93 VSS 0.15419f
+C275 vout.t92 VSS 0.86675f
+C276 vout.t47 VSS 0.33374f
+C277 vout.t39 VSS 0.34579f
+C278 vout.t48 VSS 0.2172f
+C279 vout.t56 VSS 0.22977f
+C280 vout.t41 VSS 0.19458f
+C281 vout.t40 VSS 0.19458f
+C282 vout.t50 VSS 0.2172f
+C283 vout.t58 VSS 0.22977f
+C284 vout.t49 VSS 0.2172f
+C285 vout.t57 VSS 0.22977f
+C286 vout.t43 VSS 0.19458f
+C287 vout.t42 VSS 0.19458f
+C288 vout.t52 VSS 0.2172f
+C289 vout.t60 VSS 0.22977f
+C290 vout.t51 VSS 0.2172f
+C291 vout.t59 VSS 0.22977f
+C292 vout.t45 VSS 0.22294f
+C293 vout.t44 VSS 0.19458f
+C294 vout.t62 VSS 0.22977f
+C295 vout.t53 VSS 0.2172f
+C296 vout.t61 VSS 0.22977f
+C297 vout.t54 VSS 0.3364f
+C298 vout.t63 VSS 0.31158f
+C299 vout.t46 VSS 0.27924f
+C300 vout.t73 VSS 0.53641f
+C301 vout.t65 VSS 0.18271f
+C302 vout.t66 VSS 0.18271f
+C303 vout.t67 VSS 0.18271f
+C304 vout.t68 VSS 0.18271f
+C305 vout.t69 VSS 0.18271f
+C306 vout.t70 VSS 0.18271f
+C307 vout.t72 VSS 0.47365f
+C308 vout.t36 VSS 0.1891f
+C309 vout.t26 VSS 0.24092f
+C310 vout.t17 VSS 0.34835f
+C311 vout.t27 VSS 0.34321f
+C312 vout.t25 VSS 0.24092f
+C313 vout.t16 VSS 0.22921f
+C314 vout.t8 VSS 0.31811f
+C315 vout.t15 VSS 0.22921f
+C316 vout.t7 VSS 0.20081f
+C317 vout.t6 VSS 0.20081f
+C318 vout.t5 VSS 0.20081f
+C319 vout.t24 VSS 0.24092f
+C320 vout.t33 VSS 0.1891f
+C321 vout.t23 VSS 0.24092f
+C322 vout.t14 VSS 0.22921f
+C323 vout.t22 VSS 0.24092f
+C324 vout.t13 VSS 0.22921f
+C325 vout.t12 VSS 0.22921f
+C326 vout.t4 VSS 0.20081f
+C327 vout.t3 VSS 0.20081f
+C328 vout.t11 VSS 0.22921f
+C329 vout.t21 VSS 0.24092f
+C330 vout.t30 VSS 0.28892f
+C331 vout.t20 VSS 0.24092f
+C332 vout.t19 VSS 0.2404f
+C333 vout.t10 VSS 0.22921f
+C334 vout.t2 VSS 0.20081f
+C335 vout.t9 VSS 0.22864f
+C336 vout.t1 VSS 0.28387f
+C337 vout.t0 VSS 0.3078f
+C338 vout.t18 VSS 0.2271f
+C339 vout.t28 VSS 0.30364f
+C340 vout.t29 VSS 0.28904f
+C341 vout.t31 VSS 0.1891f
+C342 vout.t32 VSS 0.1891f
+C343 vout.t34 VSS 0.1891f
+C344 vout.t35 VSS 0.1891f
+C345 vout.t37 VSS 0.26659f
+C346 vout.t91 VSS 0.80509f
+C347 vout.t90 VSS 0.51736f
+C348 vout.t74 VSS 0.24531f
+C349 vout.t76 VSS 0.19183f
+C350 vout.t77 VSS 0.19183f
+C351 vout.t78 VSS 0.19183f
+C352 vout.t79 VSS 0.19183f
+C353 vout.t80 VSS 0.19183f
+C354 vout.t81 VSS 0.19183f
+C355 vout.t82 VSS 0.19183f
+C356 vout.t83 VSS 0.19183f
+C357 vout.t84 VSS 0.19183f
+C358 vout.t85 VSS 0.19183f
+C359 vout.t86 VSS 0.19183f
+C360 vout.t87 VSS 0.19183f
+C361 vout.t88 VSS 0.24639f
+C362 vout.t103 VSS 0.30627f
+C363 vout.t102 VSS 0.26974f
+C364 vout.t101 VSS 0.26974f
+C365 vout.t100 VSS 0.26974f
+C366 vout.t99 VSS 0.26974f
+C367 vout.t98 VSS 0.26974f
+C368 vout.t97 VSS 0.26974f
+C369 vout.t96 VSS 0.26974f
+C370 vout.t95 VSS 0.30167f
+.ends
+

@@ -1,0 +1,70 @@
+** sch_path: /foss/designs/challenge_3/gf180mcu_chipalooza_dac/macros/vref_switch/schematic/xschem/vref_switch.sch
+.subckt vref_switch d0 d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d12 d13 d14 d15 vref0 vref1 vref2 vref3 vref4 vref5 vref6 vref7 vref8
++ vref9 vref10 vref11 vref12 vref13 vref14 vref15 VDD VSS
+*.PININFO d0:I d1:I d2:I d3:I d4:I d5:I d6:I d7:I d8:I d9:I d10:I d11:I d12:I d13:I d14:I d15:I vref0:O vref1:O vref2:O vref3:O
+*+ vref4:O vref5:O vref6:O vref7:O vref8:O vref9:O vref10:O vref11:O vref12:O vref13:O vref14:O vref15:O VDD:B VSS:B
+XB0 VDD VDD VSS VSS d0 vref0 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB1 VDD VDD VSS VSS d1 vref1 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB2 VDD VDD VSS VSS d2 vref2 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB3 VDD VDD VSS VSS d3 vref3 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB4 VDD VDD VSS VSS d4 vref4 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB5 VDD VDD VSS VSS d5 vref5 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB6 VDD VDD VSS VSS d6 vref6 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB7 VDD VDD VSS VSS d7 vref7 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB8 VDD VDD VSS VSS d8 vref8 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB9 VDD VDD VSS VSS d9 vref9 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB10 VDD VDD VSS VSS d10 vref10 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB11 VDD VDD VSS VSS d11 vref11 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB12 VDD VDD VSS VSS d12 vref12 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB13 VDD VDD VSS VSS d13 vref13 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB14 VDD VDD VSS VSS d14 vref14 gf180mcu_as_sc_mcu7t3v3__buff_4
+XB15 VDD VDD VSS VSS d15 vref15 gf180mcu_as_sc_mcu7t3v3__buff_4
+XD[15] VDD VDD VSS VSS d15 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[14] VDD VDD VSS VSS d14 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[13] VDD VDD VSS VSS d13 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[12] VDD VDD VSS VSS d12 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[11] VDD VDD VSS VSS d11 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[10] VDD VDD VSS VSS d10 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[9] VDD VDD VSS VSS d9 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[8] VDD VDD VSS VSS d8 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[7] VDD VDD VSS VSS d7 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[6] VDD VDD VSS VSS d6 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[5] VDD VDD VSS VSS d5 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[4] VDD VDD VSS VSS d4 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[3] VDD VDD VSS VSS d3 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[2] VDD VDD VSS VSS d2 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[1] VDD VDD VSS VSS d1 gf180mcu_as_sc_mcu7t3v3__diode_2
+XD[0] VDD VDD VSS VSS d0 gf180mcu_as_sc_mcu7t3v3__diode_2
+XDC[31] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[30] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[29] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[28] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[27] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[26] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[25] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[24] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[23] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[22] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[21] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[20] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[19] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[18] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[17] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[16] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[15] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[14] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[13] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[12] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[11] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[10] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[9] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[8] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[7] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[6] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[5] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[4] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[3] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[2] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[1] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+XDC[0] VDD VDD VSS VSS gf180mcu_as_sc_mcu7t3v3__fillcap_16
+.ends

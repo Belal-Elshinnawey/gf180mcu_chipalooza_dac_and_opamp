@@ -1,0 +1,124 @@
+* PEX produced on Sun Dec 13 12:36:27 PM CET 2026 using /foss/tools/sak/sak-pex.sh with m=3 and s=1 (extresist threshold=10000 mOhm, minres=1000 mOhm, mindelay=1 ps)
+* NGSPICE file created from R2R_network_pex.ext - technology: gf180mcuD
+
+.subckt R2R_network_pex vref0 vref1 vref2 vref3 vref4 vref5 vref6 vref7 vref8
++ vref9 vref10 vref11 vref12 vref13 vref14 vref15 vout VSS VREF
+X0 vref13 a_2855_7982# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X1 vout a_2855_8622# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X2 a_2855_8622# a_2855_7982# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X3 a_2855_4782# a_2855_4142# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X4 vref12 a_2855_7342# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X5 vref11 a_2855_6702# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X6 vref5 a_2855_2862# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X7 a_2855_4142# a_2855_3502# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X8 a_2855_3502# a_2855_2862# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X9 vref4 a_2855_2222# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X10 a_2855_7982# a_2855_7342# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X11 a_2855_7342# a_2855_6702# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X12 a_2855_6702# a_2855_6062# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X13 vref10 a_2855_6062# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X14 a_2855_2862# a_2855_2222# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X15 vref2 a_2855_942# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X16 vref0 a_2855_n338# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X17 vref9 a_2855_5422# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X18 vref3 a_2855_1582# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X19 vref1 a_2855_302# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X20 a_2855_2222# a_2855_1582# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X21 VREF a_7291_n978# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X22 vref15 vout VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X23 vref8 a_2855_4782# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X24 vref14 a_2855_8622# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X25 a_2855_6062# a_2855_5422# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X26 a_2855_5422# a_2855_4782# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X27 a_2855_1582# a_2855_942# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X28 a_2855_n338# a_7291_n978# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X29 vref7 a_2855_4142# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X30 a_2855_942# a_2855_302# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+X31 vref6 a_2855_3502# VSS.t0 ppolyf_u_1k r_width=2u r_length=39.4u
+X32 a_2855_302# a_2855_n338# VSS.t1 ppolyf_u_1k r_width=2u r_length=19.7u
+R0 VSS.t1 VSS 19.1964
+R1 VSS VSS.t0 41.484
+R2 VSS.t1 VSS.t0 352.005
+C0 a_2855_8622# a_2855_7982# 0.5815f
+C1 a_2855_8622# a_2855_7342# 0.153f
+C2 a_2855_8622# vout 0.06768f
+C3 a_2855_7982# a_2855_7342# 0.57359f
+C4 a_2855_7982# a_2855_6702# 0.22485f
+C5 a_2855_7982# vout 0.01908f
+C6 a_2855_7342# a_2855_6702# 0.57359f
+C7 a_2855_7342# a_2855_6062# 0.153f
+C8 a_2855_6702# a_2855_6062# 0.57359f
+C9 a_2855_6702# a_2855_5422# 0.22485f
+C10 a_2855_6062# a_2855_5422# 0.57359f
+C11 a_2855_6062# a_2855_4782# 0.153f
+C12 a_2855_5422# a_2855_4782# 0.57359f
+C13 a_2855_5422# a_2855_4142# 0.22485f
+C14 a_2855_4782# a_2855_4142# 0.57359f
+C15 a_2855_4782# a_2855_3502# 0.153f
+C16 a_2855_4142# a_2855_3502# 0.57359f
+C17 a_2855_4142# a_2855_2862# 0.22485f
+C18 a_2855_3502# a_2855_2862# 0.57359f
+C19 a_2855_3502# a_2855_2222# 0.153f
+C20 a_2855_2862# a_2855_2222# 0.57359f
+C21 a_2855_2862# a_2855_1582# 0.22485f
+C22 a_2855_2222# a_2855_1582# 0.57359f
+C23 a_2855_2222# a_2855_942# 0.153f
+C24 a_2855_1582# a_2855_942# 0.57359f
+C25 a_2855_1582# a_2855_302# 0.22485f
+C26 a_2855_942# a_2855_302# 0.57359f
+C27 a_2855_942# a_2855_n338# 0.153f
+C28 a_2855_302# a_2855_n338# 0.5815f
+C29 a_2855_n338# a_7291_n978# 0.01902f
+C30 a_2855_n338# VREF 0.01761f
+C31 vref15 vref14 0.01518f
+C32 vref14 vref13 0.01518f
+C33 vref13 vref12 0.01518f
+C34 vref12 vref11 0.01518f
+C35 vref11 vref10 0.0152f
+C36 vref10 vref9 0.0152f
+C37 vref9 vref8 0.01518f
+C38 vref8 vref7 0.01517f
+C39 vref7 vref6 0.01518f
+C40 vref6 vref5 0.01518f
+C41 vref5 vref4 0.01518f
+C42 vref4 vref3 0.01519f
+C43 vref3 vref2 0.01518f
+C44 vref2 vref1 0.01517f
+C45 vref1 vref0 0.01518f
+C46 VREF VSS 0.46748f
+C47 vref0 VSS 0.46792f
+C48 vref1 VSS 0.44388f
+C49 vref2 VSS 0.44337f
+C50 vref3 VSS 0.44326f
+C51 vref4 VSS 0.44326f
+C52 vref5 VSS 0.44326f
+C53 vref6 VSS 0.44326f
+C54 vref7 VSS 0.44327f
+C55 vref8 VSS 0.44327f
+C56 vref9 VSS 0.44411f
+C57 vref10 VSS 0.44411f
+C58 vref11 VSS 0.44326f
+C59 vref12 VSS 0.44326f
+C60 vref13 VSS 0.44337f
+C61 vref14 VSS 0.44388f
+C62 vout VSS 1.02155f
+C63 vref15 VSS 0.46792f
+C64 m1_7342_9962# VSS 0.30358f ; **FLOATING
+C65 a_7291_n978# VSS 1.08727f
+C66 a_2855_n338# VSS 2.84243f
+C67 a_2855_302# VSS 2.33655f
+C68 a_2855_942# VSS 2.64135f
+C69 a_2855_1582# VSS 2.05093f
+C70 a_2855_2222# VSS 2.64125f
+C71 a_2855_2862# VSS 2.05093f
+C72 a_2855_3502# VSS 2.64125f
+C73 a_2855_4142# VSS 2.05093f
+C74 a_2855_4782# VSS 2.64125f
+C75 a_2855_5422# VSS 2.05093f
+C76 a_2855_6062# VSS 2.64125f
+C77 a_2855_6702# VSS 2.05093f
+C78 a_2855_7342# VSS 2.64125f
+C79 a_2855_7982# VSS 2.30773f
+C80 a_2855_8622# VSS 2.87519f
+.ends
+
